@@ -1,19 +1,19 @@
 {
- "aggiornato": "2026-11-28T07:49:47.327Z",
+ "aggiornato": "2026-11-28T20:03:12.655Z",
  "fonti": [
   {
    "id": "tm",
    "nome": "Ticketmaster",
    "ok": true,
-   "eventi": 481,
-   "secondi": 6
+   "eventi": 477,
+   "secondi": 7
   },
   {
    "id": "to",
    "nome": "TicketOne",
    "ok": true,
-   "eventi": 3244,
-   "secondi": 113
+   "eventi": 3247,
+   "secondi": 145
   },
   {
    "id": "vt",
@@ -27,14 +27,14 @@
    "nome": "Altre biglietterie (DICE, Ticketsms, Mailticket, Do It Yourself)",
    "ok": true,
    "eventi": 75,
-   "secondi": 66
+   "secondi": 72
   },
   {
    "id": "web",
    "nome": "Siti di locali, palazzetti e festival",
    "ok": true,
-   "eventi": 105,
-   "secondi": 137
+   "eventi": 90,
+   "secondi": 148
   },
   {
    "id": "bit",
@@ -44,11 +44,11 @@
    "eventi": 0
   }
  ],
- "eventi": 2875,
+ "eventi": 2866,
  "confrontabili": 718,
  "nuoviPreferiti": 0,
  "avvisiInviati": 0,
- "durataSecondi": 494,
+ "durataSecondi": 492,
  "pagine": [
   {
    "fonte": "vivaticket",
@@ -80,7 +80,7 @@
    "fonte": "biglietterie",
    "url": "https://www.diyticket.it/search/all",
    "eventi": 1,
-   "link": 1,
+   "link": 3,
    "riserva": 1
   },
   {
@@ -205,9 +205,17 @@
    "fonte": "siti",
    "url": "https://www.unipolforum.it/it/",
    "regione": "Lombardia",
-   "eventi": 15,
-   "link": 15,
-   "riserva": 15
+   "eventi": 0,
+   "link": 0,
+   "nota": "nessun evento né link a eventi trovati",
+   "diag": {
+    "byte": 11991,
+    "linkInterni": 0,
+    "esempi": [],
+    "ldJson": 0,
+    "ticketone": [],
+    "vivaticket": []
+   }
   },
   {
    "fonte": "siti",
@@ -293,7 +301,7 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 258147,
+    "byte": 258168,
     "linkInterni": 57,
     "esempi": [
      "/wp-json/oembed/1.0/embed",
@@ -398,7 +406,7 @@
   "ticketone": [
    {
     "richieste": 201,
-    "eventi": 3244,
+    "eventi": 3247,
     "giorniPieni": 2
    }
   ]
