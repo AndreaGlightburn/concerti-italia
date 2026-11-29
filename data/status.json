@@ -1,19 +1,19 @@
 {
- "aggiornato": "2026-11-29T07:27:57.326Z",
+ "aggiornato": "2026-11-29T20:31:55.574Z",
  "fonti": [
   {
    "id": "tm",
    "nome": "Ticketmaster",
    "ok": true,
-   "eventi": 475,
-   "secondi": 7
+   "eventi": 473,
+   "secondi": 8
   },
   {
    "id": "to",
    "nome": "TicketOne",
    "ok": true,
    "eventi": 3198,
-   "secondi": 104
+   "secondi": 109
   },
   {
    "id": "vt",
@@ -26,15 +26,15 @@
    "id": "bigl",
    "nome": "Altre biglietterie (DICE, Ticketsms, Mailticket, Do It Yourself)",
    "ok": true,
-   "eventi": 74,
-   "secondi": 70
+   "eventi": 72,
+   "secondi": 72
   },
   {
    "id": "web",
    "nome": "Siti di locali, palazzetti e festival",
    "ok": true,
    "eventi": 89,
-   "secondi": 142
+   "secondi": 157
   },
   {
    "id": "bit",
@@ -44,11 +44,11 @@
    "eventi": 0
   }
  ],
- "eventi": 2826,
- "confrontabili": 706,
+ "eventi": 2824,
+ "confrontabili": 705,
  "nuoviPreferiti": 0,
  "avvisiInviati": 0,
- "durataSecondi": 424,
+ "durataSecondi": 456,
  "pagine": [
   {
    "fonte": "vivaticket",
@@ -59,8 +59,8 @@
   {
    "fonte": "biglietterie",
    "url": "https://dice.fm/browse/milano-5d68e89f7f285e094f60b00e/music/gig",
-   "eventi": 24,
-   "link": 24
+   "eventi": 23,
+   "link": 23
   },
   {
    "fonte": "biglietterie",
@@ -72,9 +72,9 @@
   {
    "fonte": "biglietterie",
    "url": "https://www.diyticket.it/",
-   "eventi": 2,
+   "eventi": 1,
    "link": 2,
-   "riserva": 2
+   "riserva": 1
   },
   {
    "fonte": "biglietterie",
@@ -98,8 +98,8 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 678653,
-    "linkInterni": 92,
+    "byte": 658321,
+    "linkInterni": 89,
     "esempi": [
      "/eventi/",
      "/feed/",
@@ -209,7 +209,7 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 11998,
+    "byte": 11961,
     "linkInterni": 0,
     "esempi": [],
     "ldJson": 0,
@@ -232,7 +232,7 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 179855,
+    "byte": 175006,
     "linkInterni": 36,
     "esempi": [
      "/xmlrpc.php",
@@ -264,9 +264,7 @@
     "ldJson": 0,
     "ticketone": [],
     "vivaticket": [
-     "vivaticket.com/it/ticket/world-of-dance-milan-2026/319718",
      "vivaticket.com/it/ticket/mammoth/294541",
-     "vivaticket.com/it/ticket/world-of-dance-milan-2026/319718",
      "vivaticket.com/it/ticket/mammoth/294541"
     ]
    }
