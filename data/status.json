@@ -1,19 +1,19 @@
 {
- "aggiornato": "2026-11-29T20:31:55.574Z",
+ "aggiornato": "2026-11-30T07:22:35.498Z",
  "fonti": [
   {
    "id": "tm",
    "nome": "Ticketmaster",
    "ok": true,
    "eventi": 473,
-   "secondi": 8
+   "secondi": 7
   },
   {
    "id": "to",
    "nome": "TicketOne",
    "ok": true,
-   "eventi": 3198,
-   "secondi": 109
+   "eventi": 3178,
+   "secondi": 106
   },
   {
    "id": "vt",
@@ -26,15 +26,15 @@
    "id": "bigl",
    "nome": "Altre biglietterie (DICE, Ticketsms, Mailticket, Do It Yourself)",
    "ok": true,
-   "eventi": 72,
-   "secondi": 72
+   "eventi": 71,
+   "secondi": 68
   },
   {
    "id": "web",
    "nome": "Siti di locali, palazzetti e festival",
    "ok": true,
-   "eventi": 89,
-   "secondi": 157
+   "eventi": 103,
+   "secondi": 147
   },
   {
    "id": "bit",
@@ -44,11 +44,11 @@
    "eventi": 0
   }
  ],
- "eventi": 2824,
- "confrontabili": 705,
+ "eventi": 2820,
+ "confrontabili": 701,
  "nuoviPreferiti": 0,
  "avvisiInviati": 0,
- "durataSecondi": 456,
+ "durataSecondi": 437,
  "pagine": [
   {
    "fonte": "vivaticket",
@@ -59,8 +59,8 @@
   {
    "fonte": "biglietterie",
    "url": "https://dice.fm/browse/milano-5d68e89f7f285e094f60b00e/music/gig",
-   "eventi": 23,
-   "link": 23
+   "eventi": 22,
+   "link": 22
   },
   {
    "fonte": "biglietterie",
@@ -80,7 +80,7 @@
    "fonte": "biglietterie",
    "url": "https://www.diyticket.it/search/all",
    "eventi": 1,
-   "link": 1,
+   "link": 4,
    "riserva": 1
   },
   {
@@ -167,7 +167,7 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 454066,
+    "byte": 454108,
     "linkInterni": 108,
     "esempi": [
      "/feed/",
@@ -205,17 +205,9 @@
    "fonte": "siti",
    "url": "https://www.unipolforum.it/it/",
    "regione": "Lombardia",
-   "eventi": 0,
-   "link": 0,
-   "nota": "nessun evento né link a eventi trovati",
-   "diag": {
-    "byte": 11961,
-    "linkInterni": 0,
-    "esempi": [],
-    "ldJson": 0,
-    "ticketone": [],
-    "vivaticket": []
-   }
+   "eventi": 15,
+   "link": 15,
+   "riserva": 15
   },
   {
    "fonte": "siti",
@@ -232,7 +224,7 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 175006,
+    "byte": 183591,
     "linkInterni": 36,
     "esempi": [
      "/xmlrpc.php",
@@ -262,10 +254,15 @@
      "/my-account/"
     ],
     "ldJson": 0,
-    "ticketone": [],
+    "ticketone": [
+     "ticketone.it/event/chelsea-wolfe-live-club-21859516/",
+     "ticketone.it/event/chelsea-wolfe-live-club-21859516/"
+    ],
     "vivaticket": [
      "vivaticket.com/it/ticket/mammoth/294541",
-     "vivaticket.com/it/ticket/mammoth/294541"
+     "vivaticket.com/ita/rimborsi",
+     "vivaticket.com/it/ticket/mammoth/294541",
+     "vivaticket.com/ita/rimborsi"
     ]
    }
   },
@@ -280,8 +277,8 @@
    "fonte": "siti",
    "url": "https://www.newageclub.it/",
    "regione": "Veneto",
-   "eventi": 25,
-   "link": 25
+   "eventi": 24,
+   "link": 24
   },
   {
    "fonte": "siti",
@@ -404,7 +401,7 @@
   "ticketone": [
    {
     "richieste": 186,
-    "eventi": 3198,
+    "eventi": 3178,
     "giorniPieni": 1
    }
   ]
