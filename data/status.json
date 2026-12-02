@@ -1,19 +1,19 @@
 {
- "aggiornato": "2026-12-01T02:04:03.730Z",
+ "aggiornato": "2026-12-02T02:30:54.298Z",
  "fonti": [
   {
    "id": "tm",
    "nome": "Ticketmaster",
    "ok": true,
-   "eventi": 474,
-   "secondi": 8
+   "eventi": 479,
+   "secondi": 6
   },
   {
    "id": "to",
    "nome": "TicketOne",
    "ok": true,
-   "eventi": 3216,
-   "secondi": 143
+   "eventi": 3232,
+   "secondi": 93
   },
   {
    "id": "vt",
@@ -27,14 +27,14 @@
    "nome": "Altre biglietterie (DICE, Ticketsms, Mailticket, Do It Yourself)",
    "ok": true,
    "eventi": 83,
-   "secondi": 78
+   "secondi": 97
   },
   {
    "id": "web",
    "nome": "Siti di locali, palazzetti e festival",
    "ok": true,
    "eventi": 104,
-   "secondi": 150
+   "secondi": 143
   },
   {
    "id": "bit",
@@ -44,11 +44,11 @@
    "eventi": 0
   }
  ],
- "eventi": 2864,
- "confrontabili": 713,
+ "eventi": 2883,
+ "confrontabili": 712,
  "nuoviPreferiti": 0,
  "avvisiInviati": 0,
- "durataSecondi": 532,
+ "durataSecondi": 443,
  "pagine": [
   {
    "fonte": "vivaticket",
@@ -98,7 +98,7 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 667843,
+    "byte": 667934,
     "linkInterni": 90,
     "esempi": [
      "/eventi/",
@@ -106,13 +106,13 @@
      "/comments/feed/",
      "/wp-json/oembed/1.0/embed",
      "/wp-content/plugins/accessibility-onetap/assets/css/accessibility-onetap-front-end.min.css",
-     "/wp-content/cache/wpfc-minified/q963lzix/9qpxi.css",
+     "/wp-content/cache/wpfc-minified/q963lzix/272fc.css",
      "/wp-content/plugins/accessibility-onetap/assets/fonts/eicons/css/elementor-icons.min.css",
-     "/wp-content/cache/wpfc-minified/qt1ajq4s/9qpxi.css",
+     "/wp-content/cache/wpfc-minified/qt1ajq4s/272fc.css",
      "/wp-content/plugins/complianz-gdpr/assets/css/cookieblocker.min.css",
      "/wp-content/uploads/complianz/css/banner-1-optin.css",
      "/wp-content/uploads/fusion-styles/0f2e095312dceef02b24767bd76a32f7.min.css",
-     "/wp-content/cache/wpfc-minified/ln9eo4lc/9qpym.css",
+     "/wp-content/cache/wpfc-minified/ln9eo4lc/272pd.css",
      "/wp-json/",
      "/wp-json/wp/v2/pages/795",
      "/xmlrpc.php",
@@ -125,7 +125,7 @@
      "/spa-scuola/",
      "/contatti/",
      "/faq/",
-     "/chi-siamo/"
+     "/santeriasb/articoli/chi-siamo/"
     ],
     "ldJson": 1,
     "ticketone": [
@@ -167,8 +167,8 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 454106,
-    "linkInterni": 108,
+    "byte": 448728,
+    "linkInterni": 107,
     "esempi": [
      "/feed/",
      "/comments/feed/",
@@ -185,7 +185,6 @@
      "/wp-content/plugins/parcheggio-partner/lib/autocomplete/easy-autocomplete.css",
      "/wp-content/plugins/parcheggio-partner/timepicker/css/bootstrap-timepicker.css",
      "/wp-content/plugins/parcheggio-partner/custom.css",
-     "/wp-content/plugins/popup-builder/public/css/theme.css",
      "/wp-content/plugins/salient-nectar-slider/css/nectar-slider.css",
      "/wp-content/uploads/useanyfont/uaf.css",
      "/wp-content/plugins/profile-builder/assets/css/placeholder-labels.css",
@@ -194,7 +193,8 @@
      "/wp-content/themes/TEatro/css/style.css",
      "/wp-content/themes/TEatro/css/header/header-secondary-nav.css",
      "/wp-content/themes/TEatro/css/off-canvas/simple-dropdown.css",
-     "/wp-content/themes/TEatro/css/elements/element-fancy-box.css"
+     "/wp-content/themes/TEatro/css/elements/element-fancy-box.css",
+     "/wp-content/themes/TEatro/css/plugins/magnific.css"
     ],
     "ldJson": 1,
     "ticketone": [],
@@ -224,7 +224,7 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 184969,
+    "byte": 185305,
     "linkInterni": 36,
     "esempi": [
      "/xmlrpc.php",
@@ -341,7 +341,7 @@
    "link": 5,
    "nota": "pagine evento senza dati strutturati",
    "diag": {
-    "byte": 88896,
+    "byte": 88886,
     "linkInterni": 54,
     "esempi": [
      "/it/festival/musica",
@@ -401,7 +401,7 @@
   "ticketone": [
    {
     "richieste": 185,
-    "eventi": 3216,
+    "eventi": 3232,
     "giorniPieni": 2
    }
   ]
