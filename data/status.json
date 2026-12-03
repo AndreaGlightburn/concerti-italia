@@ -1,19 +1,19 @@
 {
- "aggiornato": "2026-12-02T02:30:54.298Z",
+ "aggiornato": "2026-12-03T07:22:00.256Z",
  "fonti": [
   {
    "id": "tm",
    "nome": "Ticketmaster",
    "ok": true,
-   "eventi": 479,
-   "secondi": 6
+   "eventi": 474,
+   "secondi": 7
   },
   {
    "id": "to",
    "nome": "TicketOne",
    "ok": true,
-   "eventi": 3232,
-   "secondi": 93
+   "eventi": 3242,
+   "secondi": 107
   },
   {
    "id": "vt",
@@ -26,15 +26,15 @@
    "id": "bigl",
    "nome": "Altre biglietterie (DICE, Ticketsms, Mailticket, Do It Yourself)",
    "ok": true,
-   "eventi": 83,
-   "secondi": 97
+   "eventi": 82,
+   "secondi": 69
   },
   {
    "id": "web",
    "nome": "Siti di locali, palazzetti e festival",
    "ok": true,
-   "eventi": 104,
-   "secondi": 143
+   "eventi": 106,
+   "secondi": 157
   },
   {
    "id": "bit",
@@ -44,11 +44,11 @@
    "eventi": 0
   }
  ],
- "eventi": 2883,
- "confrontabili": 712,
+ "eventi": 2888,
+ "confrontabili": 715,
  "nuoviPreferiti": 0,
  "avvisiInviati": 0,
- "durataSecondi": 443,
+ "durataSecondi": 448,
  "pagine": [
   {
    "fonte": "vivaticket",
@@ -59,8 +59,8 @@
   {
    "fonte": "biglietterie",
    "url": "https://dice.fm/browse/milano-5d68e89f7f285e094f60b00e/music/gig",
-   "eventi": 22,
-   "link": 22
+   "eventi": 21,
+   "link": 21
   },
   {
    "fonte": "biglietterie",
@@ -80,7 +80,7 @@
    "fonte": "biglietterie",
    "url": "https://www.diyticket.it/search/all",
    "eventi": 1,
-   "link": 3,
+   "link": 2,
    "riserva": 1
   },
   {
@@ -98,21 +98,21 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 667934,
-    "linkInterni": 90,
+    "byte": 676276,
+    "linkInterni": 92,
     "esempi": [
      "/eventi/",
      "/feed/",
      "/comments/feed/",
      "/wp-json/oembed/1.0/embed",
      "/wp-content/plugins/accessibility-onetap/assets/css/accessibility-onetap-front-end.min.css",
-     "/wp-content/cache/wpfc-minified/q963lzix/272fc.css",
+     "/wp-content/cache/wpfc-minified/q963lzix/3uduw.css",
      "/wp-content/plugins/accessibility-onetap/assets/fonts/eicons/css/elementor-icons.min.css",
-     "/wp-content/cache/wpfc-minified/qt1ajq4s/272fc.css",
+     "/wp-content/cache/wpfc-minified/qt1ajq4s/3uduw.css",
      "/wp-content/plugins/complianz-gdpr/assets/css/cookieblocker.min.css",
      "/wp-content/uploads/complianz/css/banner-1-optin.css",
      "/wp-content/uploads/fusion-styles/0f2e095312dceef02b24767bd76a32f7.min.css",
-     "/wp-content/cache/wpfc-minified/ln9eo4lc/272pd.css",
+     "/wp-content/cache/wpfc-minified/ln9eo4lc/3uejq.css",
      "/wp-json/",
      "/wp-json/wp/v2/pages/795",
      "/xmlrpc.php",
@@ -155,9 +155,9 @@
    "fonte": "siti",
    "url": "https://www.bluenotemilano.com/",
    "regione": "Lombardia",
-   "eventi": 10,
-   "link": 10,
-   "riserva": 10
+   "eventi": 9,
+   "link": 9,
+   "riserva": 9
   },
   {
    "fonte": "siti",
@@ -224,7 +224,7 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 185305,
+    "byte": 185541,
     "linkInterni": 36,
     "esempi": [
      "/xmlrpc.php",
@@ -284,9 +284,9 @@
    "fonte": "siti",
    "url": "https://www.teatrolafenice.it/event-category/concerti-2026-27/",
    "regione": "Veneto",
-   "eventi": 22,
-   "link": 22,
-   "riserva": 22
+   "eventi": 25,
+   "link": 25,
+   "riserva": 25
   },
   {
    "fonte": "siti",
@@ -296,7 +296,7 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 258147,
+    "byte": 263285,
     "linkInterni": 57,
     "esempi": [
      "/wp-json/oembed/1.0/embed",
@@ -341,7 +341,7 @@
    "link": 5,
    "nota": "pagine evento senza dati strutturati",
    "diag": {
-    "byte": 88886,
+    "byte": 88896,
     "linkInterni": 54,
     "esempi": [
      "/it/festival/musica",
@@ -400,8 +400,8 @@
  "diagnostica": {
   "ticketone": [
    {
-    "richieste": 185,
-    "eventi": 3232,
+    "richieste": 189,
+    "eventi": 3242,
     "giorniPieni": 2
    }
   ]
