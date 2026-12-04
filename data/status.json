@@ -1,19 +1,19 @@
 {
- "aggiornato": "2026-12-03T07:22:00.256Z",
+ "aggiornato": "2026-12-04T07:56:28.571Z",
  "fonti": [
   {
    "id": "tm",
    "nome": "Ticketmaster",
    "ok": true,
-   "eventi": 474,
+   "eventi": 489,
    "secondi": 7
   },
   {
    "id": "to",
    "nome": "TicketOne",
    "ok": true,
-   "eventi": 3242,
-   "secondi": 107
+   "eventi": 3290,
+   "secondi": 137
   },
   {
    "id": "vt",
@@ -27,14 +27,14 @@
    "nome": "Altre biglietterie (DICE, Ticketsms, Mailticket, Do It Yourself)",
    "ok": true,
    "eventi": 82,
-   "secondi": 69
+   "secondi": 76
   },
   {
    "id": "web",
    "nome": "Siti di locali, palazzetti e festival",
    "ok": true,
-   "eventi": 106,
-   "secondi": 157
+   "eventi": 105,
+   "secondi": 162
   },
   {
    "id": "bit",
@@ -44,11 +44,11 @@
    "eventi": 0
   }
  ],
- "eventi": 2888,
- "confrontabili": 715,
+ "eventi": 2923,
+ "confrontabili": 741,
  "nuoviPreferiti": 0,
  "avvisiInviati": 0,
- "durataSecondi": 448,
+ "durataSecondi": 505,
  "pagine": [
   {
    "fonte": "vivaticket",
@@ -98,8 +98,8 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 676276,
-    "linkInterni": 92,
+    "byte": 663564,
+    "linkInterni": 91,
     "esempi": [
      "/eventi/",
      "/feed/",
@@ -167,8 +167,8 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 448728,
-    "linkInterni": 107,
+    "byte": 448794,
+    "linkInterni": 106,
     "esempi": [
      "/feed/",
      "/comments/feed/",
@@ -205,9 +205,9 @@
    "fonte": "siti",
    "url": "https://www.unipolforum.it/it/",
    "regione": "Lombardia",
-   "eventi": 15,
+   "eventi": 14,
    "link": 15,
-   "riserva": 15
+   "riserva": 14
   },
   {
    "fonte": "siti",
@@ -224,7 +224,7 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 185541,
+    "byte": 186112,
     "linkInterni": 36,
     "esempi": [
      "/xmlrpc.php",
@@ -296,7 +296,7 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 263285,
+    "byte": 272773,
     "linkInterni": 57,
     "esempi": [
      "/wp-json/oembed/1.0/embed",
@@ -400,8 +400,8 @@
  "diagnostica": {
   "ticketone": [
    {
-    "richieste": 189,
-    "eventi": 3242,
+    "richieste": 201,
+    "eventi": 3290,
     "giorniPieni": 2
    }
   ]
