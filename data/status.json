@@ -1,19 +1,19 @@
 {
- "aggiornato": "2026-12-04T07:56:28.571Z",
+ "aggiornato": "2026-12-04T20:51:16.828Z",
  "fonti": [
   {
    "id": "tm",
    "nome": "Ticketmaster",
    "ok": true,
-   "eventi": 489,
+   "eventi": 480,
    "secondi": 7
   },
   {
    "id": "to",
    "nome": "TicketOne",
    "ok": true,
-   "eventi": 3290,
-   "secondi": 137
+   "eventi": 3338,
+   "secondi": 121
   },
   {
    "id": "vt",
@@ -26,15 +26,15 @@
    "id": "bigl",
    "nome": "Altre biglietterie (DICE, Ticketsms, Mailticket, Do It Yourself)",
    "ok": true,
-   "eventi": 82,
+   "eventi": 84,
    "secondi": 76
   },
   {
    "id": "web",
    "nome": "Siti di locali, palazzetti e festival",
    "ok": true,
-   "eventi": 105,
-   "secondi": 162
+   "eventi": 80,
+   "secondi": 148
   },
   {
    "id": "bit",
@@ -44,11 +44,11 @@
    "eventi": 0
   }
  ],
- "eventi": 2923,
- "confrontabili": 741,
+ "eventi": 2934,
+ "confrontabili": 747,
  "nuoviPreferiti": 0,
  "avvisiInviati": 0,
- "durataSecondi": 505,
+ "durataSecondi": 475,
  "pagine": [
   {
    "fonte": "vivaticket",
@@ -59,8 +59,8 @@
   {
    "fonte": "biglietterie",
    "url": "https://dice.fm/browse/milano-5d68e89f7f285e094f60b00e/music/gig",
-   "eventi": 21,
-   "link": 21
+   "eventi": 22,
+   "link": 22
   },
   {
    "fonte": "biglietterie",
@@ -79,9 +79,9 @@
   {
    "fonte": "biglietterie",
    "url": "https://www.diyticket.it/search/all",
-   "eventi": 1,
-   "link": 2,
-   "riserva": 1
+   "eventi": 2,
+   "link": 3,
+   "riserva": 2
   },
   {
    "fonte": "siti",
@@ -98,7 +98,7 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 663564,
+    "byte": 663565,
     "linkInterni": 91,
     "esempi": [
      "/eventi/",
@@ -106,13 +106,13 @@
      "/comments/feed/",
      "/wp-json/oembed/1.0/embed",
      "/wp-content/plugins/accessibility-onetap/assets/css/accessibility-onetap-front-end.min.css",
-     "/wp-content/cache/wpfc-minified/q963lzix/3uduw.css",
+     "/wp-content/cache/wpfc-minified/q963lzix/6fdec.css",
      "/wp-content/plugins/accessibility-onetap/assets/fonts/eicons/css/elementor-icons.min.css",
-     "/wp-content/cache/wpfc-minified/qt1ajq4s/3uduw.css",
+     "/wp-content/cache/wpfc-minified/qt1ajq4s/6fdec.css",
      "/wp-content/plugins/complianz-gdpr/assets/css/cookieblocker.min.css",
      "/wp-content/uploads/complianz/css/banner-1-optin.css",
      "/wp-content/uploads/fusion-styles/0f2e095312dceef02b24767bd76a32f7.min.css",
-     "/wp-content/cache/wpfc-minified/ln9eo4lc/3uejq.css",
+     "/wp-content/cache/wpfc-minified/ln9eo4lc/6fdej.css",
      "/wp-json/",
      "/wp-json/wp/v2/pages/795",
      "/xmlrpc.php",
@@ -167,8 +167,8 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 448794,
-    "linkInterni": 106,
+    "byte": 454951,
+    "linkInterni": 107,
     "esempi": [
      "/feed/",
      "/comments/feed/",
@@ -185,6 +185,7 @@
      "/wp-content/plugins/parcheggio-partner/lib/autocomplete/easy-autocomplete.css",
      "/wp-content/plugins/parcheggio-partner/timepicker/css/bootstrap-timepicker.css",
      "/wp-content/plugins/parcheggio-partner/custom.css",
+     "/wp-content/plugins/popup-builder/public/css/theme.css",
      "/wp-content/plugins/salient-nectar-slider/css/nectar-slider.css",
      "/wp-content/uploads/useanyfont/uaf.css",
      "/wp-content/plugins/profile-builder/assets/css/placeholder-labels.css",
@@ -193,8 +194,7 @@
      "/wp-content/themes/TEatro/css/style.css",
      "/wp-content/themes/TEatro/css/header/header-secondary-nav.css",
      "/wp-content/themes/TEatro/css/off-canvas/simple-dropdown.css",
-     "/wp-content/themes/TEatro/css/elements/element-fancy-box.css",
-     "/wp-content/themes/TEatro/css/plugins/magnific.css"
+     "/wp-content/themes/TEatro/css/elements/element-fancy-box.css"
     ],
     "ldJson": 1,
     "ticketone": [],
@@ -206,7 +206,7 @@
    "url": "https://www.unipolforum.it/it/",
    "regione": "Lombardia",
    "eventi": 14,
-   "link": 15,
+   "link": 14,
    "riserva": 14
   },
   {
@@ -224,7 +224,7 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 186112,
+    "byte": 186522,
     "linkInterni": 36,
     "esempi": [
      "/xmlrpc.php",
@@ -284,9 +284,8 @@
    "fonte": "siti",
    "url": "https://www.teatrolafenice.it/event-category/concerti-2026-27/",
    "regione": "Veneto",
-   "eventi": 25,
-   "link": 25,
-   "riserva": 25
+   "eventi": 0,
+   "errore": "HTTP 502"
   },
   {
    "fonte": "siti",
@@ -296,7 +295,7 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 272773,
+    "byte": 272794,
     "linkInterni": 57,
     "esempi": [
      "/wp-json/oembed/1.0/embed",
@@ -375,7 +374,7 @@
     "vivaticket": [],
     "primoEvento": {
      "url": "https://www.operaestate.it/it/festival/bmotion/danza",
-     "byte": 94839,
+     "byte": 94831,
      "ldJson": 3,
      "microdata": false,
      "og": [],
@@ -400,9 +399,9 @@
  "diagnostica": {
   "ticketone": [
    {
-    "richieste": 201,
-    "eventi": 3290,
-    "giorniPieni": 2
+    "richieste": 202,
+    "eventi": 3338,
+    "giorniPieni": 1
    }
   ]
  }
