@@ -1,19 +1,19 @@
 {
- "aggiornato": "2026-12-04T20:51:16.828Z",
+ "aggiornato": "2026-12-05T07:46:54.881Z",
  "fonti": [
   {
    "id": "tm",
    "nome": "Ticketmaster",
    "ok": true,
-   "eventi": 480,
+   "eventi": 481,
    "secondi": 7
   },
   {
    "id": "to",
    "nome": "TicketOne",
    "ok": true,
-   "eventi": 3338,
-   "secondi": 121
+   "eventi": 3310,
+   "secondi": 101
   },
   {
    "id": "vt",
@@ -26,15 +26,15 @@
    "id": "bigl",
    "nome": "Altre biglietterie (DICE, Ticketsms, Mailticket, Do It Yourself)",
    "ok": true,
-   "eventi": 84,
-   "secondi": 76
+   "eventi": 85,
+   "secondi": 71
   },
   {
    "id": "web",
    "nome": "Siti di locali, palazzetti e festival",
    "ok": true,
-   "eventi": 80,
-   "secondi": 148
+   "eventi": 104,
+   "secondi": 219
   },
   {
    "id": "bit",
@@ -44,11 +44,11 @@
    "eventi": 0
   }
  ],
- "eventi": 2934,
- "confrontabili": 747,
+ "eventi": 2931,
+ "confrontabili": 748,
  "nuoviPreferiti": 0,
  "avvisiInviati": 0,
- "durataSecondi": 475,
+ "durataSecondi": 511,
  "pagine": [
   {
    "fonte": "vivaticket",
@@ -59,8 +59,8 @@
   {
    "fonte": "biglietterie",
    "url": "https://dice.fm/browse/milano-5d68e89f7f285e094f60b00e/music/gig",
-   "eventi": 22,
-   "link": 22
+   "eventi": 23,
+   "link": 23
   },
   {
    "fonte": "biglietterie",
@@ -80,7 +80,7 @@
    "fonte": "biglietterie",
    "url": "https://www.diyticket.it/search/all",
    "eventi": 2,
-   "link": 3,
+   "link": 2,
    "riserva": 2
   },
   {
@@ -155,9 +155,9 @@
    "fonte": "siti",
    "url": "https://www.bluenotemilano.com/",
    "regione": "Lombardia",
-   "eventi": 9,
+   "eventi": 8,
    "link": 9,
-   "riserva": 9
+   "riserva": 8
   },
   {
    "fonte": "siti",
@@ -221,50 +221,7 @@
    "url": "https://www.liveclub.it/",
    "regione": "Lombardia",
    "eventi": 0,
-   "link": 0,
-   "nota": "nessun evento né link a eventi trovati",
-   "diag": {
-    "byte": 186522,
-    "linkInterni": 36,
-    "esempi": [
-     "/xmlrpc.php",
-     "/feed/",
-     "/wp-json/oembed/1.0/embed",
-     "/wp-content/plugins/click-to-chat-for-whatsapp/new/inc/assets/css/main.css",
-     "/wp-content/plugins/buf-eventi/assets/front.css",
-     "/wp-content/themes/pro/framework/dist/css/site/stacks/integrity-light.css",
-     "/wp-content/plugins/add-search-to-menu/public/css/ivory-search.min.css",
-     "/wp-json/",
-     "/wp-json/wp/v2/pages/7",
-     "/wp-content/uploads/2020/04/cropped-live-fav-32x32.png",
-     "/wp-content/uploads/2020/04/cropped-live-fav-192x192.png",
-     "/wp-content/uploads/2020/04/cropped-live-fav-180x180.png",
-     "/wp-content/plugins/add-search-to-menu/public/css/ivory-ajax-search.min.css",
-     "/wp-content/plugins/user-registration/assets/css/sweetalert2/sweetalert2.min.css",
-     "/wp-content/plugins/user-registration/assets/css/user-registration.css",
-     "/wp-content/plugins/user-registration/assets/css/ltr_only_support.css",
-     "/wp-includes/css/dashicons.min.css",
-     "/wp-content/plugins/user-registration/assets/css/user-registration-smallscreen.css",
-     "/chi-siamo/",
-     "/tutti-gli-eventi/",
-     "/info/",
-     "/news/",
-     "/foto/",
-     "/contatti/",
-     "/my-account/"
-    ],
-    "ldJson": 0,
-    "ticketone": [
-     "ticketone.it/event/chelsea-wolfe-live-club-21859516/",
-     "ticketone.it/event/chelsea-wolfe-live-club-21859516/"
-    ],
-    "vivaticket": [
-     "vivaticket.com/it/ticket/mammoth/294541",
-     "vivaticket.com/ita/rimborsi",
-     "vivaticket.com/it/ticket/mammoth/294541",
-     "vivaticket.com/ita/rimborsi"
-    ]
-   }
+   "errore": "rete: fetch failed"
   },
   {
    "fonte": "siti",
@@ -284,8 +241,9 @@
    "fonte": "siti",
    "url": "https://www.teatrolafenice.it/event-category/concerti-2026-27/",
    "regione": "Veneto",
-   "eventi": 0,
-   "errore": "HTTP 502"
+   "eventi": 25,
+   "link": 25,
+   "riserva": 25
   },
   {
    "fonte": "siti",
@@ -374,7 +332,7 @@
     "vivaticket": [],
     "primoEvento": {
      "url": "https://www.operaestate.it/it/festival/bmotion/danza",
-     "byte": 94831,
+     "byte": 94839,
      "ldJson": 3,
      "microdata": false,
      "og": [],
@@ -399,8 +357,8 @@
  "diagnostica": {
   "ticketone": [
    {
-    "richieste": 202,
-    "eventi": 3338,
+    "richieste": 192,
+    "eventi": 3310,
     "giorniPieni": 1
    }
   ]
