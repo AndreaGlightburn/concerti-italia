@@ -1,19 +1,19 @@
 {
- "aggiornato": "2026-12-05T07:46:54.881Z",
+ "aggiornato": "2026-12-05T20:29:46.043Z",
  "fonti": [
   {
    "id": "tm",
    "nome": "Ticketmaster",
    "ok": true,
-   "eventi": 481,
+   "eventi": 472,
    "secondi": 7
   },
   {
    "id": "to",
    "nome": "TicketOne",
    "ok": true,
-   "eventi": 3310,
-   "secondi": 101
+   "eventi": 3312,
+   "secondi": 118
   },
   {
    "id": "vt",
@@ -26,15 +26,15 @@
    "id": "bigl",
    "nome": "Altre biglietterie (DICE, Ticketsms, Mailticket, Do It Yourself)",
    "ok": true,
-   "eventi": 85,
-   "secondi": 71
+   "eventi": 84,
+   "secondi": 80
   },
   {
    "id": "web",
    "nome": "Siti di locali, palazzetti e festival",
    "ok": true,
    "eventi": 104,
-   "secondi": 219
+   "secondi": 158
   },
   {
    "id": "bit",
@@ -44,11 +44,11 @@
    "eventi": 0
   }
  ],
- "eventi": 2931,
- "confrontabili": 748,
+ "eventi": 2930,
+ "confrontabili": 744,
  "nuoviPreferiti": 0,
  "avvisiInviati": 0,
- "durataSecondi": 511,
+ "durataSecondi": 485,
  "pagine": [
   {
    "fonte": "vivaticket",
@@ -59,8 +59,8 @@
   {
    "fonte": "biglietterie",
    "url": "https://dice.fm/browse/milano-5d68e89f7f285e094f60b00e/music/gig",
-   "eventi": 23,
-   "link": 23
+   "eventi": 22,
+   "link": 22
   },
   {
    "fonte": "biglietterie",
@@ -80,7 +80,7 @@
    "fonte": "biglietterie",
    "url": "https://www.diyticket.it/search/all",
    "eventi": 2,
-   "link": 2,
+   "link": 5,
    "riserva": 2
   },
   {
@@ -167,36 +167,10 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 454951,
-    "linkInterni": 107,
-    "esempi": [
-     "/feed/",
-     "/comments/feed/",
-     "/wp-json/oembed/1.0/embed",
-     "/wp-content/plugins/album-and-image-gallery-plus-lightbox-pro/assets/css/magnific-popup.css",
-     "/wp-content/plugins/album-and-image-gallery-plus-lightbox-pro/assets/css/lightbox.css",
-     "/wp-content/plugins/album-and-image-gallery-plus-lightbox-pro/assets/css/slick.css",
-     "/wp-content/plugins/album-and-image-gallery-plus-lightbox-pro/assets/css/aigpl-pro-public.min.css",
-     "/wp-content/plugins/contact-form-7/includes/css/styles.css",
-     "/wp-content/plugins/custom-related-posts/dist/public.css",
-     "/wp-content/plugins/parcheggio-partner/lib/dependencies/css/bootstrap.css",
-     "/wp-content/plugins/parcheggio-partner/lib/dist/css/bootstrap-slider.css",
-     "/wp-content/plugins/parcheggio-partner/lib/select/css/bootstrap-select.min.css",
-     "/wp-content/plugins/parcheggio-partner/lib/autocomplete/easy-autocomplete.css",
-     "/wp-content/plugins/parcheggio-partner/timepicker/css/bootstrap-timepicker.css",
-     "/wp-content/plugins/parcheggio-partner/custom.css",
-     "/wp-content/plugins/popup-builder/public/css/theme.css",
-     "/wp-content/plugins/salient-nectar-slider/css/nectar-slider.css",
-     "/wp-content/uploads/useanyfont/uaf.css",
-     "/wp-content/plugins/profile-builder/assets/css/placeholder-labels.css",
-     "/wp-content/themes/TEatro/css/font-awesome.min.css",
-     "/wp-content/themes/TEatro/css/grid-system.css",
-     "/wp-content/themes/TEatro/css/style.css",
-     "/wp-content/themes/TEatro/css/header/header-secondary-nav.css",
-     "/wp-content/themes/TEatro/css/off-canvas/simple-dropdown.css",
-     "/wp-content/themes/TEatro/css/elements/element-fancy-box.css"
-    ],
-    "ldJson": 1,
+    "byte": 168,
+    "linkInterni": 0,
+    "esempi": [],
+    "ldJson": 0,
     "ticketone": [],
     "vivaticket": []
    }
@@ -221,7 +195,48 @@
    "url": "https://www.liveclub.it/",
    "regione": "Lombardia",
    "eventi": 0,
-   "errore": "rete: fetch failed"
+   "link": 0,
+   "nota": "nessun evento né link a eventi trovati",
+   "diag": {
+    "byte": 185100,
+    "linkInterni": 36,
+    "esempi": [
+     "/xmlrpc.php",
+     "/feed/",
+     "/wp-json/oembed/1.0/embed",
+     "/wp-content/plugins/click-to-chat-for-whatsapp/new/inc/assets/css/main.css",
+     "/wp-content/plugins/buf-eventi/assets/front.css",
+     "/wp-content/themes/pro/framework/dist/css/site/stacks/integrity-light.css",
+     "/wp-content/plugins/add-search-to-menu/public/css/ivory-search.min.css",
+     "/wp-json/",
+     "/wp-json/wp/v2/pages/7",
+     "/wp-content/uploads/2020/04/cropped-live-fav-32x32.png",
+     "/wp-content/uploads/2020/04/cropped-live-fav-192x192.png",
+     "/wp-content/uploads/2020/04/cropped-live-fav-180x180.png",
+     "/wp-content/plugins/add-search-to-menu/public/css/ivory-ajax-search.min.css",
+     "/wp-content/plugins/user-registration/assets/css/sweetalert2/sweetalert2.min.css",
+     "/wp-content/plugins/user-registration/assets/css/user-registration.css",
+     "/wp-content/plugins/user-registration/assets/css/ltr_only_support.css",
+     "/wp-includes/css/dashicons.min.css",
+     "/wp-content/plugins/user-registration/assets/css/user-registration-smallscreen.css",
+     "/chi-siamo/",
+     "/tutti-gli-eventi/",
+     "/info/",
+     "/news/",
+     "/foto/",
+     "/contatti/",
+     "/my-account/"
+    ],
+    "ldJson": 0,
+    "ticketone": [
+     "ticketone.it/event/chelsea-wolfe-live-club-21859516/",
+     "ticketone.it/event/chelsea-wolfe-live-club-21859516/"
+    ],
+    "vivaticket": [
+     "vivaticket.com/ita/rimborsi",
+     "vivaticket.com/ita/rimborsi"
+    ]
+   }
   },
   {
    "fonte": "siti",
@@ -253,41 +268,12 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 272794,
-    "linkInterni": 57,
-    "esempi": [
-     "/wp-json/oembed/1.0/embed",
-     "/wp-content/plugins/sitepress-multilingual-cms/templates/language-switchers/legacy-list-horizontal/style.min.css",
-     "/wp-content/plugins/complianz-gdpr-premium/assets/css/cookieblocker.min.css",
-     "/wp-content/plugins/pojo-accessibility/assets/build/fonts.css",
-     "/wp-content/plugins/pojo-accessibility/assets/build/skip-link.css",
-     "/wp-content/themes/hello-elementor/assets/css/reset.css",
-     "/wp-content/themes/hello-elementor/assets/css/theme.css",
-     "/wp-content/themes/hello-elementor/assets/css/header-footer.css",
-     "/wp-content/plugins/elementor/assets/lib/animations/styles/e-animation-pulse-grow.min.css",
-     "/wp-content/plugins/elementor/assets/css/frontend.min.css",
-     "/wp-content/plugins/elementor/assets/css/widget-social-icons.min.css",
-     "/wp-content/plugins/elementor/assets/css/conditionals/apple-webkit.min.css",
-     "/wp-content/plugins/elementor/assets/css/widget-heading.min.css",
-     "/wp-content/plugins/elementor/assets/css/widget-image.min.css",
-     "/wp-content/plugins/elementor-pro/assets/css/widget-nav-menu.min.css",
-     "/wp-content/plugins/elementor/assets/css/widget-spacer.min.css",
-     "/wp-content/plugins/elementor/assets/lib/swiper/v8/css/swiper.min.css",
-     "/wp-content/plugins/elementor/assets/css/conditionals/e-swiper.min.css",
-     "/wp-content/plugins/elementor/assets/css/widget-image-carousel.min.css",
-     "/wp-content/plugins/elementor/assets/lib/eicons/css/elementor-icons.min.css",
-     "/wp-content/plugins/elementor/assets/lib/animations/styles/e-animation-shrink.min.css",
-     "/wp-content/plugins/elementor-pro/assets/css/widget-loop-common.min.css",
-     "/wp-content/plugins/elementor-pro/assets/css/widget-loop-carousel.min.css",
-     "/wp-content/plugins/elementor-pro/assets/css/widget-lottie.min.css",
-     "/wp-content/plugins/elementor-pro/assets/css/widget-loop-grid.min.css"
-    ],
-    "ldJson": 1,
+    "byte": 168,
+    "linkInterni": 0,
+    "esempi": [],
+    "ldJson": 0,
     "ticketone": [],
-    "vivaticket": [
-     "vivaticket.com/it",
-     "vivaticket.com/it/"
-    ]
+    "vivaticket": []
    }
   },
   {
@@ -358,7 +344,7 @@
   "ticketone": [
    {
     "richieste": 192,
-    "eventi": 3310,
+    "eventi": 3312,
     "giorniPieni": 1
    }
   ]
