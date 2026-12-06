@@ -1,19 +1,19 @@
 {
- "aggiornato": "2026-12-05T20:29:46.043Z",
+ "aggiornato": "2026-12-06T07:33:48.022Z",
  "fonti": [
   {
    "id": "tm",
    "nome": "Ticketmaster",
    "ok": true,
    "eventi": 472,
-   "secondi": 7
+   "secondi": 6
   },
   {
    "id": "to",
    "nome": "TicketOne",
    "ok": true,
-   "eventi": 3312,
-   "secondi": 118
+   "eventi": 3268,
+   "secondi": 99
   },
   {
    "id": "vt",
@@ -27,14 +27,14 @@
    "nome": "Altre biglietterie (DICE, Ticketsms, Mailticket, Do It Yourself)",
    "ok": true,
    "eventi": 84,
-   "secondi": 80
+   "secondi": 69
   },
   {
    "id": "web",
    "nome": "Siti di locali, palazzetti e festival",
    "ok": true,
    "eventi": 104,
-   "secondi": 158
+   "secondi": 136
   },
   {
    "id": "bit",
@@ -44,11 +44,11 @@
    "eventi": 0
   }
  ],
- "eventi": 2930,
- "confrontabili": 744,
+ "eventi": 2890,
+ "confrontabili": 738,
  "nuoviPreferiti": 0,
  "avvisiInviati": 0,
- "durataSecondi": 485,
+ "durataSecondi": 411,
  "pagine": [
   {
    "fonte": "vivaticket",
@@ -80,7 +80,7 @@
    "fonte": "biglietterie",
    "url": "https://www.diyticket.it/search/all",
    "eventi": 2,
-   "link": 5,
+   "link": 2,
    "riserva": 2
   },
   {
@@ -167,10 +167,36 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 168,
-    "linkInterni": 0,
-    "esempi": [],
-    "ldJson": 0,
+    "byte": 454951,
+    "linkInterni": 107,
+    "esempi": [
+     "/feed/",
+     "/comments/feed/",
+     "/wp-json/oembed/1.0/embed",
+     "/wp-content/plugins/album-and-image-gallery-plus-lightbox-pro/assets/css/magnific-popup.css",
+     "/wp-content/plugins/album-and-image-gallery-plus-lightbox-pro/assets/css/lightbox.css",
+     "/wp-content/plugins/album-and-image-gallery-plus-lightbox-pro/assets/css/slick.css",
+     "/wp-content/plugins/album-and-image-gallery-plus-lightbox-pro/assets/css/aigpl-pro-public.min.css",
+     "/wp-content/plugins/contact-form-7/includes/css/styles.css",
+     "/wp-content/plugins/custom-related-posts/dist/public.css",
+     "/wp-content/plugins/parcheggio-partner/lib/dependencies/css/bootstrap.css",
+     "/wp-content/plugins/parcheggio-partner/lib/dist/css/bootstrap-slider.css",
+     "/wp-content/plugins/parcheggio-partner/lib/select/css/bootstrap-select.min.css",
+     "/wp-content/plugins/parcheggio-partner/lib/autocomplete/easy-autocomplete.css",
+     "/wp-content/plugins/parcheggio-partner/timepicker/css/bootstrap-timepicker.css",
+     "/wp-content/plugins/parcheggio-partner/custom.css",
+     "/wp-content/plugins/popup-builder/public/css/theme.css",
+     "/wp-content/plugins/salient-nectar-slider/css/nectar-slider.css",
+     "/wp-content/uploads/useanyfont/uaf.css",
+     "/wp-content/plugins/profile-builder/assets/css/placeholder-labels.css",
+     "/wp-content/themes/TEatro/css/font-awesome.min.css",
+     "/wp-content/themes/TEatro/css/grid-system.css",
+     "/wp-content/themes/TEatro/css/style.css",
+     "/wp-content/themes/TEatro/css/header/header-secondary-nav.css",
+     "/wp-content/themes/TEatro/css/off-canvas/simple-dropdown.css",
+     "/wp-content/themes/TEatro/css/elements/element-fancy-box.css"
+    ],
+    "ldJson": 1,
     "ticketone": [],
     "vivaticket": []
    }
@@ -198,7 +224,7 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 185100,
+    "byte": 180421,
     "linkInterni": 36,
     "esempi": [
      "/xmlrpc.php",
@@ -268,12 +294,41 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 168,
-    "linkInterni": 0,
-    "esempi": [],
-    "ldJson": 0,
+    "byte": 272773,
+    "linkInterni": 57,
+    "esempi": [
+     "/wp-json/oembed/1.0/embed",
+     "/wp-content/plugins/sitepress-multilingual-cms/templates/language-switchers/legacy-list-horizontal/style.min.css",
+     "/wp-content/plugins/complianz-gdpr-premium/assets/css/cookieblocker.min.css",
+     "/wp-content/plugins/pojo-accessibility/assets/build/fonts.css",
+     "/wp-content/plugins/pojo-accessibility/assets/build/skip-link.css",
+     "/wp-content/themes/hello-elementor/assets/css/reset.css",
+     "/wp-content/themes/hello-elementor/assets/css/theme.css",
+     "/wp-content/themes/hello-elementor/assets/css/header-footer.css",
+     "/wp-content/plugins/elementor/assets/lib/animations/styles/e-animation-pulse-grow.min.css",
+     "/wp-content/plugins/elementor/assets/css/frontend.min.css",
+     "/wp-content/plugins/elementor/assets/css/widget-social-icons.min.css",
+     "/wp-content/plugins/elementor/assets/css/conditionals/apple-webkit.min.css",
+     "/wp-content/plugins/elementor/assets/css/widget-heading.min.css",
+     "/wp-content/plugins/elementor/assets/css/widget-image.min.css",
+     "/wp-content/plugins/elementor-pro/assets/css/widget-nav-menu.min.css",
+     "/wp-content/plugins/elementor/assets/css/widget-spacer.min.css",
+     "/wp-content/plugins/elementor/assets/lib/swiper/v8/css/swiper.min.css",
+     "/wp-content/plugins/elementor/assets/css/conditionals/e-swiper.min.css",
+     "/wp-content/plugins/elementor/assets/css/widget-image-carousel.min.css",
+     "/wp-content/plugins/elementor/assets/lib/eicons/css/elementor-icons.min.css",
+     "/wp-content/plugins/elementor/assets/lib/animations/styles/e-animation-shrink.min.css",
+     "/wp-content/plugins/elementor-pro/assets/css/widget-loop-common.min.css",
+     "/wp-content/plugins/elementor-pro/assets/css/widget-loop-carousel.min.css",
+     "/wp-content/plugins/elementor-pro/assets/css/widget-lottie.min.css",
+     "/wp-content/plugins/elementor-pro/assets/css/widget-loop-grid.min.css"
+    ],
+    "ldJson": 1,
     "ticketone": [],
-    "vivaticket": []
+    "vivaticket": [
+     "vivaticket.com/it",
+     "vivaticket.com/it/"
+    ]
    }
   },
   {
@@ -343,8 +398,8 @@
  "diagnostica": {
   "ticketone": [
    {
-    "richieste": 192,
-    "eventi": 3312,
+    "richieste": 196,
+    "eventi": 3268,
     "giorniPieni": 1
    }
   ]
