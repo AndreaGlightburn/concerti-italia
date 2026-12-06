@@ -1,19 +1,19 @@
 {
- "aggiornato": "2026-12-06T07:33:48.022Z",
+ "aggiornato": "2026-12-06T20:31:32.572Z",
  "fonti": [
   {
    "id": "tm",
    "nome": "Ticketmaster",
    "ok": true,
-   "eventi": 472,
-   "secondi": 6
+   "eventi": 469,
+   "secondi": 8
   },
   {
    "id": "to",
    "nome": "TicketOne",
    "ok": true,
-   "eventi": 3268,
-   "secondi": 99
+   "eventi": 3270,
+   "secondi": 128
   },
   {
    "id": "vt",
@@ -27,14 +27,14 @@
    "nome": "Altre biglietterie (DICE, Ticketsms, Mailticket, Do It Yourself)",
    "ok": true,
    "eventi": 84,
-   "secondi": 69
+   "secondi": 79
   },
   {
    "id": "web",
    "nome": "Siti di locali, palazzetti e festival",
    "ok": true,
    "eventi": 104,
-   "secondi": 136
+   "secondi": 159
   },
   {
    "id": "bit",
@@ -45,10 +45,10 @@
   }
  ],
  "eventi": 2890,
- "confrontabili": 738,
+ "confrontabili": 739,
  "nuoviPreferiti": 0,
  "avvisiInviati": 0,
- "durataSecondi": 411,
+ "durataSecondi": 491,
  "pagine": [
   {
    "fonte": "vivaticket",
@@ -80,7 +80,7 @@
    "fonte": "biglietterie",
    "url": "https://www.diyticket.it/search/all",
    "eventi": 2,
-   "link": 2,
+   "link": 3,
    "riserva": 2
   },
   {
@@ -167,7 +167,7 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 454951,
+    "byte": 454953,
     "linkInterni": 107,
     "esempi": [
      "/feed/",
@@ -294,7 +294,7 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 272773,
+    "byte": 272794,
     "linkInterni": 57,
     "esempi": [
      "/wp-json/oembed/1.0/embed",
@@ -399,7 +399,7 @@
   "ticketone": [
    {
     "richieste": 196,
-    "eventi": 3268,
+    "eventi": 3270,
     "giorniPieni": 1
    }
   ]
