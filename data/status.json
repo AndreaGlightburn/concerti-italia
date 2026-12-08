@@ -1,19 +1,19 @@
 {
- "aggiornato": "2026-12-08T02:00:19.993Z",
+ "aggiornato": "2026-12-08T18:27:22.537Z",
  "fonti": [
   {
    "id": "tm",
    "nome": "Ticketmaster",
    "ok": true,
-   "eventi": 471,
-   "secondi": 8
+   "eventi": 472,
+   "secondi": 7
   },
   {
    "id": "to",
    "nome": "TicketOne",
    "ok": true,
    "eventi": 3231,
-   "secondi": 117
+   "secondi": 119
   },
   {
    "id": "vt",
@@ -34,7 +34,7 @@
    "nome": "Siti di locali, palazzetti e festival",
    "ok": true,
    "eventi": 102,
-   "secondi": 154
+   "secondi": 149
   },
   {
    "id": "bit",
@@ -44,11 +44,11 @@
    "eventi": 0
   }
  ],
- "eventi": 2852,
+ "eventi": 2853,
  "confrontabili": 736,
  "nuoviPreferiti": 0,
  "avvisiInviati": 0,
- "durataSecondi": 484,
+ "durataSecondi": 481,
  "pagine": [
   {
    "fonte": "vivaticket",
@@ -98,8 +98,8 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 663565,
-    "linkInterni": 91,
+    "byte": 630885,
+    "linkInterni": 86,
     "esempi": [
      "/eventi/",
      "/feed/",
@@ -129,11 +129,11 @@
     ],
     "ldJson": 1,
     "ticketone": [
-     "ticketone.it/event/levante-santeria-toscana-31-22149187/",
      "ticketone.it/event/sonohra-santeria-toscana-31-22293423/",
      "ticketone.it/event/the-zen-circus-santeria-toscana-31-22389841/",
      "ticketone.it/artist/the-zen-circus/",
-     "ticketone.it/artist/the-zen-circus/"
+     "ticketone.it/artist/the-zen-circus/",
+     "ticketone.it/event/the-zen-circus-santeria-toscana-31-22390000/"
     ],
     "vivaticket": [
      "vivaticket.com/it/ticket/catch-your-breath/303185",
@@ -167,7 +167,7 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 454953,
+    "byte": 454955,
     "linkInterni": 107,
     "esempi": [
      "/feed/",
@@ -224,7 +224,7 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 185164,
+    "byte": 185081,
     "linkInterni": 36,
     "esempi": [
      "/xmlrpc.php",
@@ -294,7 +294,7 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 272421,
+    "byte": 278304,
     "linkInterni": 57,
     "esempi": [
      "/wp-json/oembed/1.0/embed",
