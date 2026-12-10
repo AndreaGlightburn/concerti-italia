@@ -1,19 +1,19 @@
 {
- "aggiornato": "2026-12-10T03:01:54.192Z",
+ "aggiornato": "2026-12-10T22:44:39.450Z",
  "fonti": [
   {
    "id": "tm",
    "nome": "Ticketmaster",
    "ok": true,
-   "eventi": 472,
+   "eventi": 469,
    "secondi": 7
   },
   {
    "id": "to",
    "nome": "TicketOne",
    "ok": true,
-   "eventi": 3243,
-   "secondi": 96
+   "eventi": 3275,
+   "secondi": 125
   },
   {
    "id": "vt",
@@ -27,14 +27,14 @@
    "nome": "Altre biglietterie (DICE, Ticketsms, Mailticket, Do It Yourself)",
    "ok": true,
    "eventi": 74,
-   "secondi": 65
+   "secondi": 67
   },
   {
    "id": "web",
    "nome": "Siti di locali, palazzetti e festival",
    "ok": true,
    "eventi": 90,
-   "secondi": 169
+   "secondi": 195
   },
   {
    "id": "bit",
@@ -44,11 +44,11 @@
    "eventi": 0
   }
  ],
- "eventi": 2851,
- "confrontabili": 734,
+ "eventi": 2880,
+ "confrontabili": 737,
  "nuoviPreferiti": 0,
  "avvisiInviati": 0,
- "durataSecondi": 443,
+ "durataSecondi": 518,
  "pagine": [
   {
    "fonte": "vivaticket",
@@ -80,7 +80,7 @@
    "fonte": "biglietterie",
    "url": "https://www.diyticket.it/search/all",
    "eventi": 2,
-   "link": 3,
+   "link": 2,
    "riserva": 2
   },
   {
@@ -98,7 +98,7 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 649404,
+    "byte": 649596,
     "linkInterni": 89,
     "esempi": [
      "/eventi/",
@@ -106,13 +106,13 @@
      "/comments/feed/",
      "/wp-json/oembed/1.0/embed",
      "/wp-content/plugins/accessibility-onetap/assets/css/accessibility-onetap-front-end.min.css",
-     "/wp-content/cache/wpfc-minified/q963lzix/fq97u.css",
+     "/wp-content/cache/wpfc-minified/q963lzix/h8y3x.css",
      "/wp-content/plugins/accessibility-onetap/assets/fonts/eicons/css/elementor-icons.min.css",
-     "/wp-content/cache/wpfc-minified/qt1ajq4s/fq97u.css",
+     "/wp-content/cache/wpfc-minified/qt1ajq4s/h8y3x.css",
      "/wp-content/plugins/complianz-gdpr/assets/css/cookieblocker.min.css",
      "/wp-content/uploads/complianz/css/banner-1-optin.css",
      "/wp-content/uploads/fusion-styles/0f2e095312dceef02b24767bd76a32f7.min.css",
-     "/wp-content/cache/wpfc-minified/ln9eo4lc/fqe6r.css",
+     "/wp-content/cache/wpfc-minified/ln9eo4lc/h8ye0.css",
      "/wp-json/",
      "/wp-json/wp/v2/pages/795",
      "/xmlrpc.php",
@@ -167,7 +167,7 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 454750,
+    "byte": 455992,
     "linkInterni": 107,
     "esempi": [
      "/feed/",
@@ -209,7 +209,7 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 438837,
+    "byte": 438938,
     "linkInterni": 49,
     "esempi": [
      "/_next/static/css/1bc24c9b26800efe.css",
@@ -235,8 +235,8 @@
      "/all-events/armani-olimpia-milano-vs-una-hotels-reggio-emilia-tickets-ae1718406",
      "/all-events/cesare-cremonini-tickets-ae211034",
      "/all-events/armani-olimpia-milano-vs-paris-basketball-tickets-ae1718407",
-     "/all-events/armani-olimpia-milano-vs-maxima-roma-tickets-ae1718408",
-     "/all-events/armani-olimpia-milano-vs-openjobmetis-varese-tickets-ae1718409"
+     "/all-events/numia-vero-volley-milano-vs-igor-gorgonzola-novara-tickets-ae1716809",
+     "/all-events/armani-olimpia-milano-vs-maxima-roma-tickets-ae1718408"
     ],
     "ldJson": 0,
     "ticketone": [],
@@ -287,10 +287,12 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 284189,
-    "linkInterni": 57,
+    "byte": 236715,
+    "linkInterni": 58,
     "esempi": [
      "/wp-json/oembed/1.0/embed",
+     "/wp-content/mu-plugins/ama-header/assets/ama-header.css",
+     "/wp-content/plugins/jet-smart-filters/assets/css/early.css",
      "/wp-content/plugins/sitepress-multilingual-cms/templates/language-switchers/legacy-list-horizontal/style.min.css",
      "/wp-content/plugins/complianz-gdpr-premium/assets/css/cookieblocker.min.css",
      "/wp-content/plugins/pojo-accessibility/assets/build/fonts.css",
@@ -298,28 +300,25 @@
      "/wp-content/themes/hello-elementor/assets/css/reset.css",
      "/wp-content/themes/hello-elementor/assets/css/theme.css",
      "/wp-content/themes/hello-elementor/assets/css/header-footer.css",
-     "/wp-content/plugins/elementor/assets/lib/animations/styles/e-animation-pulse-grow.min.css",
-     "/wp-content/plugins/elementor/assets/css/frontend.min.css",
-     "/wp-content/plugins/elementor/assets/css/widget-social-icons.min.css",
-     "/wp-content/plugins/elementor/assets/css/conditionals/apple-webkit.min.css",
-     "/wp-content/plugins/elementor/assets/css/widget-heading.min.css",
-     "/wp-content/plugins/elementor/assets/css/widget-image.min.css",
-     "/wp-content/plugins/elementor-pro/assets/css/widget-nav-menu.min.css",
-     "/wp-content/plugins/elementor/assets/css/widget-spacer.min.css",
-     "/wp-content/plugins/elementor/assets/lib/swiper/v8/css/swiper.min.css",
-     "/wp-content/plugins/elementor/assets/css/conditionals/e-swiper.min.css",
-     "/wp-content/plugins/elementor/assets/css/widget-image-carousel.min.css",
      "/wp-content/plugins/elementor/assets/lib/eicons/css/elementor-icons.min.css",
-     "/wp-content/plugins/elementor/assets/lib/animations/styles/e-animation-shrink.min.css",
-     "/wp-content/plugins/elementor-pro/assets/css/widget-loop-common.min.css",
-     "/wp-content/plugins/elementor-pro/assets/css/widget-loop-carousel.min.css",
-     "/wp-content/plugins/elementor-pro/assets/css/widget-lottie.min.css",
-     "/wp-content/plugins/elementor-pro/assets/css/widget-loop-grid.min.css"
+     "/wp-content/plugins/elementor/assets/css/frontend.min.css",
+     "/wp-content/plugins/elementor/assets/css/widget-heading.min.css",
+     "/wp-content/plugins/elementor-pro/assets/css/widget-form.min.css",
+     "/wp-content/uploads/elementor/css/base-desktop.css",
+     "/wp-content/uploads/elementor/css/default-desktop.css",
+     "/wp-content/uploads/elementor/css/global-18-frontend-desktop.css",
+     "/wp-content/uploads/elementor/css/local-18329-frontend-desktop.css",
+     "/wp-content/uploads/elementor/css/local-18-frontend-desktop.css",
+     "/wp-content/uploads/elementor/css/local-18277-frontend-desktop.css",
+     "/wp-content/uploads/elementor/css/default-tablet.css",
+     "/wp-content/uploads/elementor/css/global-18-frontend-tablet.css",
+     "/wp-content/uploads/elementor/css/local-18329-frontend-tablet.css",
+     "/wp-content/uploads/elementor/css/local-18-frontend-tablet.css",
+     "/wp-content/uploads/elementor/css/local-18277-frontend-tablet.css"
     ],
     "ldJson": 1,
     "ticketone": [],
     "vivaticket": [
-     "vivaticket.com/it",
      "vivaticket.com/it/"
     ]
    }
@@ -391,8 +390,8 @@
  "diagnostica": {
   "ticketone": [
    {
-    "richieste": 184,
-    "eventi": 3243,
+    "richieste": 190,
+    "eventi": 3275,
     "giorniPieni": 1
    }
   ]
