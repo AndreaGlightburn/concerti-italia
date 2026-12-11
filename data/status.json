@@ -1,19 +1,19 @@
 {
- "aggiornato": "2026-12-10T22:44:39.450Z",
+ "aggiornato": "2026-12-11T15:06:56.297Z",
  "fonti": [
   {
    "id": "tm",
    "nome": "Ticketmaster",
    "ok": true,
-   "eventi": 469,
+   "eventi": 474,
    "secondi": 7
   },
   {
    "id": "to",
    "nome": "TicketOne",
    "ok": true,
-   "eventi": 3275,
-   "secondi": 125
+   "eventi": 3283,
+   "secondi": 119
   },
   {
    "id": "vt",
@@ -26,15 +26,15 @@
    "id": "bigl",
    "nome": "Altre biglietterie (DICE, Ticketsms, Mailticket, Do It Yourself)",
    "ok": true,
-   "eventi": 74,
-   "secondi": 67
+   "eventi": 73,
+   "secondi": 72
   },
   {
    "id": "web",
    "nome": "Siti di locali, palazzetti e festival",
    "ok": true,
    "eventi": 90,
-   "secondi": 195
+   "secondi": 152
   },
   {
    "id": "bit",
@@ -44,11 +44,11 @@
    "eventi": 0
   }
  ],
- "eventi": 2880,
- "confrontabili": 737,
+ "eventi": 2883,
+ "confrontabili": 744,
  "nuoviPreferiti": 0,
  "avvisiInviati": 0,
- "durataSecondi": 518,
+ "durataSecondi": 468,
  "pagine": [
   {
    "fonte": "vivaticket",
@@ -65,9 +65,9 @@
   {
    "fonte": "biglietterie",
    "url": "https://www.mailticket.it/",
-   "eventi": 49,
-   "link": 49,
-   "riserva": 49
+   "eventi": 48,
+   "link": 48,
+   "riserva": 48
   },
   {
    "fonte": "biglietterie",
@@ -98,8 +98,8 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 649596,
-    "linkInterni": 89,
+    "byte": 641636,
+    "linkInterni": 87,
     "esempi": [
      "/eventi/",
      "/feed/",
@@ -209,7 +209,7 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 438938,
+    "byte": 434194,
     "linkInterni": 49,
     "esempi": [
      "/_next/static/css/1bc24c9b26800efe.css",
@@ -230,13 +230,13 @@
      "/latuavisita",
      "/PARTNERSHIP",
      "/tempolibero",
-     "/all-events/armani-olimpia-milano-vs-fc-bayern-munich-tickets-ae1718189",
      "/all-events/lucio-corsi-tickets-ae1616894",
      "/all-events/armani-olimpia-milano-vs-una-hotels-reggio-emilia-tickets-ae1718406",
      "/all-events/cesare-cremonini-tickets-ae211034",
      "/all-events/armani-olimpia-milano-vs-paris-basketball-tickets-ae1718407",
      "/all-events/numia-vero-volley-milano-vs-igor-gorgonzola-novara-tickets-ae1716809",
-     "/all-events/armani-olimpia-milano-vs-maxima-roma-tickets-ae1718408"
+     "/all-events/armani-olimpia-milano-vs-maxima-roma-tickets-ae1718408",
+     "/all-events/armani-olimpia-milano-vs-openjobmetis-varese-tickets-ae1718409"
     ],
     "ldJson": 0,
     "ticketone": [],
@@ -255,7 +255,45 @@
    "url": "https://www.liveclub.it/",
    "regione": "Lombardia",
    "eventi": 0,
-   "errore": "rete: fetch failed"
+   "link": 0,
+   "nota": "nessun evento né link a eventi trovati",
+   "diag": {
+    "byte": 187646,
+    "linkInterni": 36,
+    "esempi": [
+     "/xmlrpc.php",
+     "/feed/",
+     "/wp-json/oembed/1.0/embed",
+     "/wp-content/plugins/click-to-chat-for-whatsapp/new/inc/assets/css/main.css",
+     "/wp-content/plugins/buf-eventi/assets/front.css",
+     "/wp-content/themes/pro/framework/dist/css/site/stacks/integrity-light.css",
+     "/wp-content/plugins/add-search-to-menu/public/css/ivory-search.min.css",
+     "/wp-json/",
+     "/wp-json/wp/v2/pages/7",
+     "/wp-content/uploads/2020/04/cropped-live-fav-32x32.png",
+     "/wp-content/uploads/2020/04/cropped-live-fav-192x192.png",
+     "/wp-content/uploads/2020/04/cropped-live-fav-180x180.png",
+     "/wp-content/plugins/add-search-to-menu/public/css/ivory-ajax-search.min.css",
+     "/wp-content/plugins/user-registration/assets/css/sweetalert2/sweetalert2.min.css",
+     "/wp-content/plugins/user-registration/assets/css/user-registration.css",
+     "/wp-content/plugins/user-registration/assets/css/ltr_only_support.css",
+     "/wp-includes/css/dashicons.min.css",
+     "/wp-content/plugins/user-registration/assets/css/user-registration-smallscreen.css",
+     "/chi-siamo/",
+     "/tutti-gli-eventi/",
+     "/info/",
+     "/news/",
+     "/foto/",
+     "/contatti/",
+     "/my-account/"
+    ],
+    "ldJson": 0,
+    "ticketone": [
+     "ticketone.it/event/chelsea-wolfe-live-club-21859516/",
+     "ticketone.it/event/chelsea-wolfe-live-club-21859516/"
+    ],
+    "vivaticket": []
+   }
   },
   {
    "fonte": "siti",
@@ -287,7 +325,7 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 236715,
+    "byte": 237126,
     "linkInterni": 58,
     "esempi": [
      "/wp-json/oembed/1.0/embed",
@@ -390,8 +428,8 @@
  "diagnostica": {
   "ticketone": [
    {
-    "richieste": 190,
-    "eventi": 3275,
+    "richieste": 184,
+    "eventi": 3283,
     "giorniPieni": 1
    }
   ]
