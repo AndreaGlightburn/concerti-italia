@@ -1,19 +1,19 @@
 {
- "aggiornato": "2026-12-11T15:06:56.297Z",
+ "aggiornato": "2026-12-12T09:35:16.522Z",
  "fonti": [
   {
    "id": "tm",
    "nome": "Ticketmaster",
    "ok": true,
-   "eventi": 474,
+   "eventi": 461,
    "secondi": 7
   },
   {
    "id": "to",
    "nome": "TicketOne",
    "ok": true,
-   "eventi": 3283,
-   "secondi": 119
+   "eventi": 3248,
+   "secondi": 108
   },
   {
    "id": "vt",
@@ -26,15 +26,15 @@
    "id": "bigl",
    "nome": "Altre biglietterie (DICE, Ticketsms, Mailticket, Do It Yourself)",
    "ok": true,
-   "eventi": 73,
-   "secondi": 72
+   "eventi": 77,
+   "secondi": 69
   },
   {
    "id": "web",
    "nome": "Siti di locali, palazzetti e festival",
    "ok": true,
    "eventi": 90,
-   "secondi": 152
+   "secondi": 139
   },
   {
    "id": "bit",
@@ -44,11 +44,11 @@
    "eventi": 0
   }
  ],
- "eventi": 2883,
- "confrontabili": 744,
+ "eventi": 2854,
+ "confrontabili": 737,
  "nuoviPreferiti": 0,
  "avvisiInviati": 0,
- "durataSecondi": 468,
+ "durataSecondi": 430,
  "pagine": [
   {
    "fonte": "vivaticket",
@@ -59,15 +59,15 @@
   {
    "fonte": "biglietterie",
    "url": "https://dice.fm/browse/milano-5d68e89f7f285e094f60b00e/music/gig",
-   "eventi": 23,
-   "link": 23
+   "eventi": 24,
+   "link": 24
   },
   {
    "fonte": "biglietterie",
    "url": "https://www.mailticket.it/",
-   "eventi": 48,
-   "link": 48,
-   "riserva": 48
+   "eventi": 51,
+   "link": 51,
+   "riserva": 51
   },
   {
    "fonte": "biglietterie",
@@ -209,8 +209,8 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 434194,
-    "linkInterni": 49,
+    "byte": 424492,
+    "linkInterni": 48,
     "esempi": [
      "/_next/static/css/1bc24c9b26800efe.css",
      "/_next/static/css/4b1c4e0e9eb5f06f.css",
@@ -230,13 +230,13 @@
      "/latuavisita",
      "/PARTNERSHIP",
      "/tempolibero",
-     "/all-events/lucio-corsi-tickets-ae1616894",
      "/all-events/armani-olimpia-milano-vs-una-hotels-reggio-emilia-tickets-ae1718406",
      "/all-events/cesare-cremonini-tickets-ae211034",
      "/all-events/armani-olimpia-milano-vs-paris-basketball-tickets-ae1718407",
      "/all-events/numia-vero-volley-milano-vs-igor-gorgonzola-novara-tickets-ae1716809",
      "/all-events/armani-olimpia-milano-vs-maxima-roma-tickets-ae1718408",
-     "/all-events/armani-olimpia-milano-vs-openjobmetis-varese-tickets-ae1718409"
+     "/all-events/armani-olimpia-milano-vs-openjobmetis-varese-tickets-ae1718409",
+     "/all-events/armani-olimpia-milano-vs-hapoel-ibi-tel-aviv-tickets-ae1718413"
     ],
     "ldJson": 0,
     "ticketone": [],
@@ -258,7 +258,7 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 187646,
+    "byte": 187633,
     "linkInterni": 36,
     "esempi": [
      "/xmlrpc.php",
@@ -325,7 +325,7 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 237126,
+    "byte": 237124,
     "linkInterni": 58,
     "esempi": [
      "/wp-json/oembed/1.0/embed",
@@ -428,8 +428,8 @@
  "diagnostica": {
   "ticketone": [
    {
-    "richieste": 184,
-    "eventi": 3283,
+    "richieste": 188,
+    "eventi": 3248,
     "giorniPieni": 1
    }
   ]
