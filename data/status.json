@@ -1,19 +1,19 @@
 {
- "aggiornato": "2026-12-12T09:35:16.522Z",
+ "aggiornato": "2026-12-13T04:27:02.886Z",
  "fonti": [
   {
    "id": "tm",
    "nome": "Ticketmaster",
    "ok": true,
-   "eventi": 461,
+   "eventi": 454,
    "secondi": 7
   },
   {
    "id": "to",
    "nome": "TicketOne",
    "ok": true,
-   "eventi": 3248,
-   "secondi": 108
+   "eventi": 3203,
+   "secondi": 101
   },
   {
    "id": "vt",
@@ -26,15 +26,15 @@
    "id": "bigl",
    "nome": "Altre biglietterie (DICE, Ticketsms, Mailticket, Do It Yourself)",
    "ok": true,
-   "eventi": 77,
-   "secondi": 69
+   "eventi": 74,
+   "secondi": 65
   },
   {
    "id": "web",
    "nome": "Siti di locali, palazzetti e festival",
    "ok": true,
-   "eventi": 90,
-   "secondi": 139
+   "eventi": 93,
+   "secondi": 136
   },
   {
    "id": "bit",
@@ -44,11 +44,11 @@
    "eventi": 0
   }
  ],
- "eventi": 2854,
- "confrontabili": 737,
+ "eventi": 2813,
+ "confrontabili": 731,
  "nuoviPreferiti": 0,
  "avvisiInviati": 0,
- "durataSecondi": 430,
+ "durataSecondi": 407,
  "pagine": [
   {
    "fonte": "vivaticket",
@@ -65,9 +65,9 @@
   {
    "fonte": "biglietterie",
    "url": "https://www.mailticket.it/",
-   "eventi": 51,
-   "link": 51,
-   "riserva": 51
+   "eventi": 48,
+   "link": 48,
+   "riserva": 48
   },
   {
    "fonte": "biglietterie",
@@ -98,8 +98,8 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 641636,
-    "linkInterni": 87,
+    "byte": 627658,
+    "linkInterni": 85,
     "esempi": [
      "/eventi/",
      "/feed/",
@@ -155,9 +155,9 @@
    "fonte": "siti",
    "url": "https://www.bluenotemilano.com/",
    "regione": "Lombardia",
-   "eventi": 8,
-   "link": 9,
-   "riserva": 8
+   "eventi": 9,
+   "link": 10,
+   "riserva": 9
   },
   {
    "fonte": "siti",
@@ -247,8 +247,8 @@
    "fonte": "siti",
    "url": "https://www.circolomagnolia.it/",
    "regione": "Lombardia",
-   "eventi": 18,
-   "link": 18
+   "eventi": 20,
+   "link": 20
   },
   {
    "fonte": "siti",
@@ -258,7 +258,7 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 187633,
+    "byte": 186051,
     "linkInterni": 36,
     "esempi": [
      "/xmlrpc.php",
@@ -288,10 +288,7 @@
      "/my-account/"
     ],
     "ldJson": 0,
-    "ticketone": [
-     "ticketone.it/event/chelsea-wolfe-live-club-21859516/",
-     "ticketone.it/event/chelsea-wolfe-live-club-21859516/"
-    ],
+    "ticketone": [],
     "vivaticket": []
    }
   },
@@ -325,7 +322,7 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 237124,
+    "byte": 237277,
     "linkInterni": 58,
     "esempi": [
      "/wp-json/oembed/1.0/embed",
@@ -428,9 +425,9 @@
  "diagnostica": {
   "ticketone": [
    {
-    "richieste": 188,
-    "eventi": 3248,
-    "giorniPieni": 1
+    "richieste": 193,
+    "eventi": 3203,
+    "giorniPieni": 0
    }
   ]
  }
