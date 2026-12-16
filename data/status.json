@@ -1,12 +1,12 @@
 {
- "aggiornato": "2026-12-16T08:34:41.576Z",
+ "aggiornato": "2026-12-16T21:04:18.634Z",
  "fonti": [
   {
    "id": "tm",
    "nome": "Ticketmaster",
    "ok": true,
-   "eventi": 444,
-   "secondi": 6
+   "eventi": 443,
+   "secondi": 7
   },
   {
    "id": "to",
@@ -26,15 +26,15 @@
    "id": "bigl",
    "nome": "Altre biglietterie (DICE, Ticketsms, Mailticket, Do It Yourself)",
    "ok": true,
-   "eventi": 74,
-   "secondi": 67
+   "eventi": 75,
+   "secondi": 70
   },
   {
    "id": "web",
    "nome": "Siti di locali, palazzetti e festival",
    "ok": true,
    "eventi": 91,
-   "secondi": 145
+   "secondi": 135
   },
   {
    "id": "bit",
@@ -48,7 +48,7 @@
  "confrontabili": 38,
  "nuoviPreferiti": 0,
  "avvisiInviati": 0,
- "durataSecondi": 292,
+ "durataSecondi": 282,
  "pagine": [
   {
    "fonte": "vivaticket",
@@ -65,9 +65,9 @@
   {
    "fonte": "biglietterie",
    "url": "https://www.mailticket.it/",
-   "eventi": 47,
-   "link": 47,
-   "riserva": 47
+   "eventi": 48,
+   "link": 48,
+   "riserva": 48
   },
   {
    "fonte": "biglietterie",
@@ -98,8 +98,8 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 613179,
-    "linkInterni": 83,
+    "byte": 606727,
+    "linkInterni": 82,
     "esempi": [
      "/eventi/",
      "/feed/",
@@ -209,8 +209,8 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 411305,
-    "linkInterni": 49,
+    "byte": 440733,
+    "linkInterni": 50,
     "esempi": [
      "/_next/static/css/1bc24c9b26800efe.css",
      "/_next/static/css/4b1c4e0e9eb5f06f.css",
@@ -231,12 +231,12 @@
      "/latuavisita",
      "/PARTNERSHIP",
      "/tempolibero",
+     "/all-events/cesare-cremonini-tickets-ae211034",
      "/all-events/armani-olimpia-milano-vs-paris-basketball-tickets-ae1718407",
      "/all-events/numia-vero-volley-milano-vs-igor-gorgonzola-novara-tickets-ae1716809",
      "/all-events/armani-olimpia-milano-vs-maxima-roma-tickets-ae1718408",
      "/all-events/armani-olimpia-milano-vs-openjobmetis-varese-tickets-ae1718409",
-     "/all-events/armani-olimpia-milano-vs-hapoel-ibi-tel-aviv-tickets-ae1718413",
-     "/all-events/armani-olimpia-milano-vs-ldlc-asvel-villeurbanne-tickets-ae1718414"
+     "/all-events/armani-olimpia-milano-vs-hapoel-ibi-tel-aviv-tickets-ae1718413"
     ],
     "ldJson": 0,
     "ticketone": [],
@@ -258,8 +258,8 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 186294,
-    "linkInterni": 36,
+    "byte": 186616,
+    "linkInterni": 35,
     "esempi": [
      "/xmlrpc.php",
      "/feed/",
@@ -280,7 +280,7 @@
      "/wp-includes/css/dashicons.min.css",
      "/wp-content/plugins/user-registration/assets/css/user-registration-smallscreen.css",
      "/chi-siamo/",
-     "/tutti-gli-eventi/",
+     "/eventi/",
      "/info/",
      "/news/",
      "/foto/",
