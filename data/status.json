@@ -1,12 +1,12 @@
 {
- "aggiornato": "2026-12-15T13:56:41.155Z",
+ "aggiornato": "2026-12-16T08:34:41.576Z",
  "fonti": [
   {
    "id": "tm",
    "nome": "Ticketmaster",
    "ok": true,
-   "eventi": 448,
-   "secondi": 7
+   "eventi": 444,
+   "secondi": 6
   },
   {
    "id": "to",
@@ -27,13 +27,13 @@
    "nome": "Altre biglietterie (DICE, Ticketsms, Mailticket, Do It Yourself)",
    "ok": true,
    "eventi": 74,
-   "secondi": 68
+   "secondi": 67
   },
   {
    "id": "web",
    "nome": "Siti di locali, palazzetti e festival",
    "ok": true,
-   "eventi": 92,
+   "eventi": 91,
    "secondi": 145
   },
   {
@@ -44,11 +44,11 @@
    "eventi": 0
   }
  ],
- "eventi": 562,
+ "eventi": 557,
  "confrontabili": 38,
  "nuoviPreferiti": 0,
  "avvisiInviati": 0,
- "durataSecondi": 299,
+ "durataSecondi": 292,
  "pagine": [
   {
    "fonte": "vivaticket",
@@ -167,7 +167,7 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 455828,
+    "byte": 455650,
     "linkInterni": 108,
     "esempi": [
      "/feed/",
@@ -209,8 +209,8 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 423880,
-    "linkInterni": 50,
+    "byte": 411305,
+    "linkInterni": 49,
     "esempi": [
      "/_next/static/css/1bc24c9b26800efe.css",
      "/_next/static/css/4b1c4e0e9eb5f06f.css",
@@ -231,12 +231,12 @@
      "/latuavisita",
      "/PARTNERSHIP",
      "/tempolibero",
-     "/all-events/cesare-cremonini-tickets-ae211034",
      "/all-events/armani-olimpia-milano-vs-paris-basketball-tickets-ae1718407",
      "/all-events/numia-vero-volley-milano-vs-igor-gorgonzola-novara-tickets-ae1716809",
      "/all-events/armani-olimpia-milano-vs-maxima-roma-tickets-ae1718408",
      "/all-events/armani-olimpia-milano-vs-openjobmetis-varese-tickets-ae1718409",
-     "/all-events/armani-olimpia-milano-vs-hapoel-ibi-tel-aviv-tickets-ae1718413"
+     "/all-events/armani-olimpia-milano-vs-hapoel-ibi-tel-aviv-tickets-ae1718413",
+     "/all-events/armani-olimpia-milano-vs-ldlc-asvel-villeurbanne-tickets-ae1718414"
     ],
     "ldJson": 0,
     "ticketone": [],
@@ -247,8 +247,8 @@
    "fonte": "siti",
    "url": "https://www.circolomagnolia.it/",
    "regione": "Lombardia",
-   "eventi": 20,
-   "link": 20
+   "eventi": 19,
+   "link": 19
   },
   {
    "fonte": "siti",
