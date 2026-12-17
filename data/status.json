@@ -1,12 +1,12 @@
 {
- "aggiornato": "2026-12-16T21:04:18.634Z",
+ "aggiornato": "2026-12-17T05:52:47.338Z",
  "fonti": [
   {
    "id": "tm",
    "nome": "Ticketmaster",
    "ok": true,
    "eventi": 443,
-   "secondi": 7
+   "secondi": 6
   },
   {
    "id": "to",
@@ -27,14 +27,14 @@
    "nome": "Altre biglietterie (DICE, Ticketsms, Mailticket, Do It Yourself)",
    "ok": true,
    "eventi": 75,
-   "secondi": 70
+   "secondi": 75
   },
   {
    "id": "web",
    "nome": "Siti di locali, palazzetti e festival",
    "ok": true,
    "eventi": 91,
-   "secondi": 135
+   "secondi": 145
   },
   {
    "id": "bit",
@@ -48,7 +48,7 @@
  "confrontabili": 38,
  "nuoviPreferiti": 0,
  "avvisiInviati": 0,
- "durataSecondi": 282,
+ "durataSecondi": 300,
  "pagine": [
   {
    "fonte": "vivaticket",
@@ -167,8 +167,8 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 455650,
-    "linkInterni": 108,
+    "byte": 455592,
+    "linkInterni": 109,
     "esempi": [
      "/feed/",
      "/comments/feed/",
@@ -209,8 +209,8 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 440733,
-    "linkInterni": 50,
+    "byte": 427878,
+    "linkInterni": 49,
     "esempi": [
      "/_next/static/css/1bc24c9b26800efe.css",
      "/_next/static/css/4b1c4e0e9eb5f06f.css",
@@ -231,12 +231,12 @@
      "/latuavisita",
      "/PARTNERSHIP",
      "/tempolibero",
-     "/all-events/cesare-cremonini-tickets-ae211034",
      "/all-events/armani-olimpia-milano-vs-paris-basketball-tickets-ae1718407",
      "/all-events/numia-vero-volley-milano-vs-igor-gorgonzola-novara-tickets-ae1716809",
      "/all-events/armani-olimpia-milano-vs-maxima-roma-tickets-ae1718408",
      "/all-events/armani-olimpia-milano-vs-openjobmetis-varese-tickets-ae1718409",
-     "/all-events/armani-olimpia-milano-vs-hapoel-ibi-tel-aviv-tickets-ae1718413"
+     "/all-events/armani-olimpia-milano-vs-hapoel-ibi-tel-aviv-tickets-ae1718413",
+     "/all-events/armani-olimpia-milano-vs-ldlc-asvel-villeurbanne-tickets-ae1718414"
     ],
     "ldJson": 0,
     "ticketone": [],
@@ -322,7 +322,7 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 237848,
+    "byte": 237849,
     "linkInterni": 58,
     "esempi": [
      "/wp-json/oembed/1.0/embed",
