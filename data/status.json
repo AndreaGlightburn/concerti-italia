@@ -1,11 +1,11 @@
 {
- "aggiornato": "2026-12-18T12:46:09.812Z",
+ "aggiornato": "2026-12-18T21:59:16.204Z",
  "fonti": [
   {
    "id": "tm",
    "nome": "Ticketmaster",
    "ok": true,
-   "eventi": 485,
+   "eventi": 481,
    "secondi": 7
   },
   {
@@ -26,15 +26,15 @@
    "id": "bigl",
    "nome": "Altre biglietterie (DICE, Ticketsms, Mailticket, Do It Yourself)",
    "ok": true,
-   "eventi": 72,
-   "secondi": 65
+   "eventi": 73,
+   "secondi": 73
   },
   {
    "id": "web",
    "nome": "Siti di locali, palazzetti e festival",
    "ok": true,
-   "eventi": 92,
-   "secondi": 134
+   "eventi": 93,
+   "secondi": 188
   },
   {
    "id": "bit",
@@ -44,11 +44,11 @@
    "eventi": 0
   }
  ],
- "eventi": 584,
+ "eventi": 582,
  "confrontabili": 45,
  "nuoviPreferiti": 0,
  "avvisiInviati": 0,
- "durataSecondi": 287,
+ "durataSecondi": 365,
  "pagine": [
   {
    "fonte": "vivaticket",
@@ -59,8 +59,8 @@
   {
    "fonte": "biglietterie",
    "url": "https://dice.fm/browse/milano-5d68e89f7f285e094f60b00e/music/gig",
-   "eventi": 23,
-   "link": 23
+   "eventi": 24,
+   "link": 24
   },
   {
    "fonte": "biglietterie",
@@ -76,7 +76,7 @@
    "link": 1,
    "nota": "pagine evento senza dati strutturati",
    "diag": {
-    "byte": 139105,
+    "byte": 138760,
     "linkInterni": 44,
     "esempi": [
      "/favicon.ico",
@@ -110,7 +110,7 @@
     "vivaticket": [],
     "primoEvento": {
      "url": "https://www.diyticket.it/events/Musica/34433/concerto-di-natale-xxvi-ed-brunori-sas",
-     "byte": 139105,
+     "byte": 138760,
      "ldJson": 0,
      "microdata": false,
      "og": [
@@ -118,10 +118,10 @@
       "<meta property=\"og:description\" content=\"Do It Yourself è il nuovo servizio di prevendita di biglietti per concerti, teatro, sport e cultura. Prenota online, paga e ritira presso i punti Mooney\" />"
      ],
      "date": [
+      "6 gennaio 2027",
       "20 Marzo 2027",
       "24 Aprile 2027",
       "8 Maggio 2027",
-      "6 gennaio 2027",
       "5 gennaio 2027"
      ]
     }
@@ -149,8 +149,8 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 628766,
-    "linkInterni": 85,
+    "byte": 668971,
+    "linkInterni": 91,
     "esempi": [
      "/eventi/",
      "/feed/",
@@ -218,7 +218,7 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 455592,
+    "byte": 455613,
     "linkInterni": 109,
     "esempi": [
      "/feed/",
@@ -260,8 +260,8 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 428062,
-    "linkInterni": 49,
+    "byte": 441139,
+    "linkInterni": 50,
     "esempi": [
      "/_next/static/css/1bc24c9b26800efe.css",
      "/_next/static/css/4b1c4e0e9eb5f06f.css",
@@ -282,12 +282,12 @@
      "/latuavisita",
      "/PARTNERSHIP",
      "/tempolibero",
+     "/all-events/cesare-cremonini-tickets-ae211034",
      "/all-events/armani-olimpia-milano-vs-paris-basketball-tickets-ae1718407",
      "/all-events/numia-vero-volley-milano-vs-igor-gorgonzola-novara-tickets-ae1716809",
      "/all-events/armani-olimpia-milano-vs-maxima-roma-tickets-ae1718408",
      "/all-events/armani-olimpia-milano-vs-openjobmetis-varese-tickets-ae1718409",
-     "/all-events/armani-olimpia-milano-vs-hapoel-ibi-tel-aviv-tickets-ae1718413",
-     "/all-events/armani-olimpia-milano-vs-ldlc-asvel-villeurbanne-tickets-ae1718414"
+     "/all-events/armani-olimpia-milano-vs-hapoel-ibi-tel-aviv-tickets-ae1718413"
     ],
     "ldJson": 0,
     "ticketone": [],
@@ -298,8 +298,8 @@
    "fonte": "siti",
    "url": "https://www.circolomagnolia.it/",
    "regione": "Lombardia",
-   "eventi": 20,
-   "link": 20
+   "eventi": 21,
+   "link": 21
   },
   {
    "fonte": "siti",
@@ -414,56 +414,7 @@
    "url": "https://www.operaestate.it/it/festival/musica",
    "regione": "Veneto",
    "eventi": 0,
-   "link": 5,
-   "nota": "pagine evento senza dati strutturati",
-   "diag": {
-    "byte": 88976,
-    "linkInterni": 55,
-    "esempi": [
-     "/it/festival/musica",
-     "/en/festival-eng/music",
-     "/it/component/finder/search",
-     "/images/layout/opera-estate-logo.svg",
-     "/media/vendor/joomla-custom-elements/css/joomla-alert.min.css",
-     "/plugins/system/cookiespolicynotificationbar/assets/css/cpnb-style.min.css",
-     "/plugins/system/cookiespolicynotificationbar/assets/css/balloon.min.css",
-     "/media/system/css/joomla-fontawesome.min.css",
-     "/templates/yootheme/css/theme.9.css",
-     "/templates/yootheme/css/theme.update.css",
-     "/media/plg_system_jcepro/site/css/content.min.css",
-     "/media/mod_languages/css/template.min.css",
-     "/it/festival/musica.md",
-     "/it/",
-     "/it/news",
-     "/it/archivio",
-     "/it/progetti-formativi-2",
-     "/it/progetti-formativi-2/culturafutura",
-     "/it/festival/programma",
-     "/it/festival/danza",
-     "/it/festival/teatro",
-     "/it/festival/lirica",
-     "/it/festival/bmotion",
-     "/it/festival/bmotion/danza",
-     "/it/festival/bmotion/teatro"
-    ],
-    "ldJson": 3,
-    "ticketone": [],
-    "vivaticket": [],
-    "primoEvento": {
-     "url": "https://www.operaestate.it/it/festival/bmotion/danza",
-     "byte": 94919,
-     "ldJson": 3,
-     "microdata": false,
-     "og": [],
-     "date": [
-      "5.0.59",
-      "5.0.59",
-      "5.0.59",
-      "5.0.59",
-      "5.0.59"
-     ]
-    }
-   }
+   "errore": "rete: fetch failed"
   },
   {
    "fonte": "siti",
