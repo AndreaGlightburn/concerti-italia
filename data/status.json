@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17T22:05:44.787Z",
+ "aggiornato": "2026-12-18T05:24:00.131Z",
  "fonti": [
   {
    "id": "tm",
@@ -11,9 +11,9 @@
   {
    "id": "to",
    "nome": "TicketOne",
-   "ok": true,
-   "eventi": 3357,
-   "secondi": 129
+   "ok": false,
+   "errore": "HTTP 403",
+   "eventi": 0
   },
   {
    "id": "vt",
@@ -26,15 +26,15 @@
    "id": "bigl",
    "nome": "Altre biglietterie (DICE, Ticketsms, Mailticket, Do It Yourself)",
    "ok": true,
-   "eventi": 74,
-   "secondi": 66
+   "eventi": 73,
+   "secondi": 72
   },
   {
    "id": "web",
    "nome": "Siti di locali, palazzetti e festival",
    "ok": true,
    "eventi": 92,
-   "secondi": 270
+   "secondi": 200
   },
   {
    "id": "bit",
@@ -44,11 +44,11 @@
    "eventi": 0
   }
  ],
- "eventi": 2938,
- "confrontabili": 770,
+ "eventi": 568,
+ "confrontabili": 45,
  "nuoviPreferiti": 0,
  "avvisiInviati": 0,
- "durataSecondi": 602,
+ "durataSecondi": 371,
  "pagine": [
   {
    "fonte": "vivaticket",
@@ -65,16 +65,67 @@
   {
    "fonte": "biglietterie",
    "url": "https://www.mailticket.it/",
-   "eventi": 47,
-   "link": 47,
-   "riserva": 47
+   "eventi": 46,
+   "link": 46,
+   "riserva": 46
   },
   {
    "fonte": "biglietterie",
    "url": "https://www.diyticket.it/",
-   "eventi": 1,
+   "eventi": 0,
    "link": 1,
-   "riserva": 1
+   "nota": "pagine evento senza dati strutturati",
+   "diag": {
+    "byte": 139105,
+    "linkInterni": 44,
+    "esempi": [
+     "/favicon.ico",
+     "/css/jquery-ui.css",
+     "/css/summernote.css",
+     "/css/sweetalert.css",
+     "/css/styles.css",
+     "/css_home/bootstrap.css",
+     "/css_home/icons.css",
+     "/css_home/typography.css",
+     "/css_home/scrollbar.css",
+     "/css_home/animate.css",
+     "/cloudslider/css/cloudslider.css",
+     "/cubeportfolio/css/cubeportfolio.css",
+     "/css_home/slick.css",
+     "/css_home/slick-theme.css",
+     "/nivo-lightbox/nivo-lightbox.css",
+     "/nivo-lightbox/themes/default/default.css",
+     "/css_home/click-hover-effects.css",
+     "/owl-carousel/assets/owl.carousel.css",
+     "/owl-carousel/assets/owl.theme.default.min.css",
+     "/css_home/theme2.css",
+     "/css_home/color.css",
+     "/search/all",
+     "/selfhelp",
+     "/selfhelp-ticket",
+     "/faq"
+    ],
+    "ldJson": 0,
+    "ticketone": [],
+    "vivaticket": [],
+    "primoEvento": {
+     "url": "https://www.diyticket.it/events/Musica/34433/concerto-di-natale-xxvi-ed-brunori-sas",
+     "byte": 139105,
+     "ldJson": 0,
+     "microdata": false,
+     "og": [
+      "<meta property=\"og:title\" content=\"Do It Yourself - biglietti concerti, teatro, sport, cultura\" />",
+      "<meta property=\"og:description\" content=\"Do It Yourself è il nuovo servizio di prevendita di biglietti per concerti, teatro, sport e cultura. Prenota online, paga e ritira presso i punti Mooney\" />"
+     ],
+     "date": [
+      "20 Marzo 2027",
+      "24 Aprile 2027",
+      "8 Maggio 2027",
+      "4 gennaio 2027",
+      "4 Marzo 2027"
+     ]
+    }
+   }
   },
   {
    "fonte": "biglietterie",
@@ -255,42 +306,7 @@
    "url": "https://www.liveclub.it/",
    "regione": "Lombardia",
    "eventi": 0,
-   "link": 0,
-   "nota": "nessun evento né link a eventi trovati",
-   "diag": {
-    "byte": 186847,
-    "linkInterni": 35,
-    "esempi": [
-     "/xmlrpc.php",
-     "/feed/",
-     "/wp-json/oembed/1.0/embed",
-     "/wp-content/plugins/click-to-chat-for-whatsapp/new/inc/assets/css/main.css",
-     "/wp-content/plugins/buf-eventi/assets/front.css",
-     "/wp-content/themes/pro/framework/dist/css/site/stacks/integrity-light.css",
-     "/wp-content/plugins/add-search-to-menu/public/css/ivory-search.min.css",
-     "/wp-json/",
-     "/wp-json/wp/v2/pages/7",
-     "/wp-content/uploads/2020/04/cropped-live-fav-32x32.png",
-     "/wp-content/uploads/2020/04/cropped-live-fav-192x192.png",
-     "/wp-content/uploads/2020/04/cropped-live-fav-180x180.png",
-     "/wp-content/plugins/add-search-to-menu/public/css/ivory-ajax-search.min.css",
-     "/wp-content/plugins/user-registration/assets/css/sweetalert2/sweetalert2.min.css",
-     "/wp-content/plugins/user-registration/assets/css/user-registration.css",
-     "/wp-content/plugins/user-registration/assets/css/ltr_only_support.css",
-     "/wp-includes/css/dashicons.min.css",
-     "/wp-content/plugins/user-registration/assets/css/user-registration-smallscreen.css",
-     "/chi-siamo/",
-     "/eventi/",
-     "/info/",
-     "/news/",
-     "/foto/",
-     "/contatti/",
-     "/my-account/"
-    ],
-    "ldJson": 0,
-    "ticketone": [],
-    "vivaticket": []
-   }
+   "errore": "rete: fetch failed"
   },
   {
    "fonte": "siti",
@@ -400,7 +416,7 @@
     "vivaticket": [],
     "primoEvento": {
      "url": "https://www.operaestate.it/it/festival/bmotion/danza",
-     "byte": 94919,
+     "byte": 94909,
      "ldJson": 3,
      "microdata": false,
      "og": [],
@@ -423,12 +439,6 @@
   }
  ],
  "diagnostica": {
-  "ticketone": [
-   {
-    "richieste": 207,
-    "eventi": 3357,
-    "giorniPieni": 0
-   }
-  ]
+  "ticketone": []
  }
 }
