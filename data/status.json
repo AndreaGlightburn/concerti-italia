@@ -1,11 +1,11 @@
 {
- "aggiornato": "2026-12-19T17:06:00.953Z",
+ "aggiornato": "2026-12-19T21:19:00.318Z",
  "fonti": [
   {
    "id": "tm",
    "nome": "Ticketmaster",
    "ok": true,
-   "eventi": 482,
+   "eventi": 474,
    "secondi": 7
   },
   {
@@ -27,14 +27,14 @@
    "nome": "Altre biglietterie (DICE, Ticketsms, Mailticket, Do It Yourself)",
    "ok": true,
    "eventi": 73,
-   "secondi": 78
+   "secondi": 64
   },
   {
    "id": "web",
    "nome": "Siti di locali, palazzetti e festival",
    "ok": true,
    "eventi": 93,
-   "secondi": 154
+   "secondi": 143
   },
   {
    "id": "bit",
@@ -44,11 +44,11 @@
    "eventi": 0
   }
  ],
- "eventi": 582,
- "confrontabili": 46,
+ "eventi": 576,
+ "confrontabili": 44,
  "nuoviPreferiti": 0,
  "avvisiInviati": 0,
- "durataSecondi": 327,
+ "durataSecondi": 302,
  "pagine": [
   {
    "fonte": "vivaticket",
@@ -118,10 +118,10 @@
       "<meta property=\"og:description\" content=\"Do It Yourself è il nuovo servizio di prevendita di biglietti per concerti, teatro, sport e cultura. Prenota online, paga e ritira presso i punti Mooney\" />"
      ],
      "date": [
-      "6 gennaio 2027",
       "20 Marzo 2027",
       "24 Aprile 2027",
       "8 Maggio 2027",
+      "6 gennaio 2027",
       "16 gennaio 2027"
      ]
     }
@@ -218,7 +218,7 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 167,
+    "byte": 166,
     "linkInterni": 0,
     "esempi": [],
     "ldJson": 0,
@@ -347,7 +347,7 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 167,
+    "byte": 166,
     "linkInterni": 0,
     "esempi": [],
     "ldJson": 0,
