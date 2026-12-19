@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-19T12:08:17.851Z",
+ "aggiornato": "2026-12-19T17:06:00.953Z",
  "fonti": [
   {
    "id": "tm",
@@ -27,14 +27,14 @@
    "nome": "Altre biglietterie (DICE, Ticketsms, Mailticket, Do It Yourself)",
    "ok": true,
    "eventi": 73,
-   "secondi": 70
+   "secondi": 78
   },
   {
    "id": "web",
    "nome": "Siti di locali, palazzetti e festival",
    "ok": true,
    "eventi": 93,
-   "secondi": 160
+   "secondi": 154
   },
   {
    "id": "bit",
@@ -48,7 +48,7 @@
  "confrontabili": 46,
  "nuoviPreferiti": 0,
  "avvisiInviati": 0,
- "durataSecondi": 324,
+ "durataSecondi": 327,
  "pagine": [
   {
    "fonte": "vivaticket",
@@ -122,7 +122,7 @@
       "20 Marzo 2027",
       "24 Aprile 2027",
       "8 Maggio 2027",
-      "5 GENNAIO 2027"
+      "16 gennaio 2027"
      ]
     }
    }
@@ -218,7 +218,7 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 168,
+    "byte": 167,
     "linkInterni": 0,
     "esempi": [],
     "ldJson": 0,
@@ -347,7 +347,7 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 168,
+    "byte": 167,
     "linkInterni": 0,
     "esempi": [],
     "ldJson": 0,
@@ -363,7 +363,7 @@
    "link": 5,
    "nota": "pagine evento senza dati strutturati",
    "diag": {
-    "byte": 89123,
+    "byte": 88976,
     "linkInterni": 55,
     "esempi": [
      "/it/festival/musica",
@@ -397,7 +397,7 @@
     "vivaticket": [],
     "primoEvento": {
      "url": "https://www.operaestate.it/it/festival/bmotion/danza",
-     "byte": 95066,
+     "byte": 94919,
      "ldJson": 3,
      "microdata": false,
      "og": [],
