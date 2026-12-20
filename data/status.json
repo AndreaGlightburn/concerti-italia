@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-20T12:17:00.019Z",
+ "aggiornato": "2026-12-20T17:24:44.484Z",
  "fonti": [
   {
    "id": "tm",
@@ -27,14 +27,14 @@
    "nome": "Altre biglietterie (DICE, Ticketsms, Mailticket, Do It Yourself)",
    "ok": true,
    "eventi": 70,
-   "secondi": 63
+   "secondi": 67
   },
   {
    "id": "web",
    "nome": "Siti di locali, palazzetti e festival",
    "ok": true,
    "eventi": 93,
-   "secondi": 187
+   "secondi": 169
   },
   {
    "id": "bit",
@@ -44,11 +44,11 @@
    "eventi": 0
   }
  ],
- "eventi": 572,
- "confrontabili": 44,
+ "eventi": 571,
+ "confrontabili": 45,
  "nuoviPreferiti": 0,
  "avvisiInviati": 0,
- "durataSecondi": 344,
+ "durataSecondi": 333,
  "pagine": [
   {
    "fonte": "vivaticket",
@@ -76,7 +76,7 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 136834,
+    "byte": 137683,
     "linkInterni": 42,
     "esempi": [
      "/favicon.ico",
@@ -292,7 +292,7 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 181813,
+    "byte": 184355,
     "linkInterni": 35,
     "esempi": [
      "/xmlrpc.php",
@@ -434,7 +434,7 @@
     "vivaticket": [],
     "primoEvento": {
      "url": "https://www.operaestate.it/it/festival/bmotion/danza",
-     "byte": 94919,
+     "byte": 94911,
      "ldJson": 3,
      "microdata": false,
      "og": [],
