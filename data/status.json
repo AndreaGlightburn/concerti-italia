@@ -1,19 +1,19 @@
 {
- "aggiornato": "2026-12-21T05:41:01.228Z",
+ "aggiornato": "2026-12-21T15:22:40.141Z",
  "fonti": [
   {
    "id": "tm",
    "nome": "Ticketmaster",
    "ok": true,
-   "eventi": 473,
+   "eventi": 488,
    "secondi": 7
   },
   {
    "id": "to",
    "nome": "TicketOne",
    "ok": true,
-   "eventi": 3314,
-   "secondi": 124
+   "eventi": 3352,
+   "secondi": 126
   },
   {
    "id": "vt",
@@ -26,15 +26,15 @@
    "id": "bigl",
    "nome": "Altre biglietterie (DICE, Ticketsms, Mailticket, Do It Yourself)",
    "ok": true,
-   "eventi": 70,
-   "secondi": 66
+   "eventi": 71,
+   "secondi": 60
   },
   {
    "id": "web",
    "nome": "Siti di locali, palazzetti e festival",
    "ok": true,
    "eventi": 92,
-   "secondi": 174
+   "secondi": 177
   },
   {
    "id": "bit",
@@ -44,11 +44,11 @@
    "eventi": 0
   }
  ],
- "eventi": 2889,
- "confrontabili": 761,
+ "eventi": 2938,
+ "confrontabili": 770,
  "nuoviPreferiti": 0,
  "avvisiInviati": 0,
- "durataSecondi": 482,
+ "durataSecondi": 493,
  "pagine": [
   {
    "fonte": "vivaticket",
@@ -65,9 +65,9 @@
   {
    "fonte": "biglietterie",
    "url": "https://www.mailticket.it/",
-   "eventi": 43,
-   "link": 43,
-   "riserva": 43
+   "eventi": 44,
+   "link": 44,
+   "riserva": 44
   },
   {
    "fonte": "biglietterie",
@@ -76,7 +76,7 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 138415,
+    "byte": 138014,
     "linkInterni": 42,
     "esempi": [
      "/favicon.ico",
@@ -243,7 +243,7 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 435335,
+    "byte": 441139,
     "linkInterni": 50,
     "esempi": [
      "/_next/static/css/1bc24c9b26800efe.css",
@@ -292,8 +292,8 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 189755,
-    "linkInterni": 35,
+    "byte": 189639,
+    "linkInterni": 39,
     "esempi": [
      "/xmlrpc.php",
      "/feed/",
@@ -313,13 +313,13 @@
      "/wp-content/plugins/user-registration/assets/css/ltr_only_support.css",
      "/wp-includes/css/dashicons.min.css",
      "/wp-content/plugins/user-registration/assets/css/user-registration-smallscreen.css",
+     "/wp-content/plugins/overlay-news-grid/assets/css/grid.css",
      "/chi-siamo/",
      "/eventi/",
      "/info/",
      "/news/",
      "/foto/",
-     "/contatti/",
-     "/my-account/"
+     "/contatti/"
     ],
     "ldJson": 0,
     "ticketone": [],
@@ -460,7 +460,7 @@
   "ticketone": [
    {
     "richieste": 207,
-    "eventi": 3314,
+    "eventi": 3352,
     "giorniPieni": 0
    }
   ]
