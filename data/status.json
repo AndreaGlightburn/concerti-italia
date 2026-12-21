@@ -1,19 +1,19 @@
 {
- "aggiornato": "2026-12-20T21:37:15.779Z",
+ "aggiornato": "2026-12-21T05:41:01.228Z",
  "fonti": [
   {
    "id": "tm",
    "nome": "Ticketmaster",
    "ok": true,
    "eventi": 473,
-   "secondi": 8
+   "secondi": 7
   },
   {
    "id": "to",
    "nome": "TicketOne",
-   "ok": false,
-   "errore": "HTTP 403",
-   "eventi": 0
+   "ok": true,
+   "eventi": 3314,
+   "secondi": 124
   },
   {
    "id": "vt",
@@ -27,14 +27,14 @@
    "nome": "Altre biglietterie (DICE, Ticketsms, Mailticket, Do It Yourself)",
    "ok": true,
    "eventi": 70,
-   "secondi": 62
+   "secondi": 66
   },
   {
    "id": "web",
    "nome": "Siti di locali, palazzetti e festival",
    "ok": true,
-   "eventi": 93,
-   "secondi": 167
+   "eventi": 92,
+   "secondi": 174
   },
   {
    "id": "bit",
@@ -44,11 +44,11 @@
    "eventi": 0
   }
  ],
- "eventi": 571,
- "confrontabili": 44,
+ "eventi": 2889,
+ "confrontabili": 761,
  "nuoviPreferiti": 0,
  "avvisiInviati": 0,
- "durataSecondi": 328,
+ "durataSecondi": 482,
  "pagine": [
   {
    "fonte": "vivaticket",
@@ -76,7 +76,7 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 139097,
+    "byte": 138415,
     "linkInterni": 42,
     "esempi": [
      "/favicon.ico",
@@ -201,7 +201,7 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 455613,
+    "byte": 455766,
     "linkInterni": 109,
     "esempi": [
      "/feed/",
@@ -292,7 +292,7 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 184355,
+    "byte": 189755,
     "linkInterni": 35,
     "esempi": [
      "/xmlrpc.php",
@@ -344,9 +344,9 @@
    "fonte": "siti",
    "url": "https://www.teatrolafenice.it/event-category/concerti-2026-27/",
    "regione": "Veneto",
-   "eventi": 25,
-   "link": 25,
-   "riserva": 25
+   "eventi": 24,
+   "link": 24,
+   "riserva": 24
   },
   {
    "fonte": "siti",
@@ -457,6 +457,12 @@
   }
  ],
  "diagnostica": {
-  "ticketone": []
+  "ticketone": [
+   {
+    "richieste": 207,
+    "eventi": 3314,
+    "giorniPieni": 0
+   }
+  ]
  }
 }
