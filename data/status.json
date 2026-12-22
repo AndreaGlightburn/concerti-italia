@@ -1,19 +1,19 @@
 {
- "aggiornato": "2026-12-21T15:22:40.141Z",
+ "aggiornato": "2026-12-22T00:36:24.555Z",
  "fonti": [
   {
    "id": "tm",
    "nome": "Ticketmaster",
    "ok": true,
-   "eventi": 488,
+   "eventi": 490,
    "secondi": 7
   },
   {
    "id": "to",
    "nome": "TicketOne",
    "ok": true,
-   "eventi": 3352,
-   "secondi": 126
+   "eventi": 3370,
+   "secondi": 130
   },
   {
    "id": "vt",
@@ -26,15 +26,15 @@
    "id": "bigl",
    "nome": "Altre biglietterie (DICE, Ticketsms, Mailticket, Do It Yourself)",
    "ok": true,
-   "eventi": 71,
-   "secondi": 60
+   "eventi": 69,
+   "secondi": 61
   },
   {
    "id": "web",
    "nome": "Siti di locali, palazzetti e festival",
    "ok": true,
    "eventi": 92,
-   "secondi": 177
+   "secondi": 184
   },
   {
    "id": "bit",
@@ -44,11 +44,11 @@
    "eventi": 0
   }
  ],
- "eventi": 2938,
- "confrontabili": 770,
+ "eventi": 2940,
+ "confrontabili": 785,
  "nuoviPreferiti": 0,
  "avvisiInviati": 0,
- "durataSecondi": 493,
+ "durataSecondi": 497,
  "pagine": [
   {
    "fonte": "vivaticket",
@@ -59,15 +59,15 @@
   {
    "fonte": "biglietterie",
    "url": "https://dice.fm/browse/milano-5d68e89f7f285e094f60b00e/music/gig",
-   "eventi": 24,
-   "link": 24
+   "eventi": 23,
+   "link": 23
   },
   {
    "fonte": "biglietterie",
    "url": "https://www.mailticket.it/",
-   "eventi": 44,
-   "link": 44,
-   "riserva": 44
+   "eventi": 43,
+   "link": 43,
+   "riserva": 43
   },
   {
    "fonte": "biglietterie",
@@ -243,8 +243,8 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 441139,
-    "linkInterni": 50,
+    "byte": 428284,
+    "linkInterni": 49,
     "esempi": [
      "/_next/static/css/1bc24c9b26800efe.css",
      "/_next/static/css/4b1c4e0e9eb5f06f.css",
@@ -265,12 +265,12 @@
      "/latuavisita",
      "/PARTNERSHIP",
      "/tempolibero",
-     "/all-events/cesare-cremonini-tickets-ae211034",
      "/all-events/armani-olimpia-milano-vs-paris-basketball-tickets-ae1718407",
      "/all-events/numia-vero-volley-milano-vs-igor-gorgonzola-novara-tickets-ae1716809",
      "/all-events/armani-olimpia-milano-vs-maxima-roma-tickets-ae1718408",
      "/all-events/armani-olimpia-milano-vs-openjobmetis-varese-tickets-ae1718409",
-     "/all-events/armani-olimpia-milano-vs-hapoel-ibi-tel-aviv-tickets-ae1718413"
+     "/all-events/armani-olimpia-milano-vs-hapoel-ibi-tel-aviv-tickets-ae1718413",
+     "/all-events/armani-olimpia-milano-vs-ldlc-asvel-villeurbanne-tickets-ae1718414"
     ],
     "ldJson": 0,
     "ticketone": [],
@@ -459,8 +459,8 @@
  "diagnostica": {
   "ticketone": [
    {
-    "richieste": 207,
-    "eventi": 3352,
+    "richieste": 199,
+    "eventi": 3370,
     "giorniPieni": 0
    }
   ]
