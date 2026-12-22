@@ -1,19 +1,19 @@
 {
- "aggiornato": "2026-12-22T00:36:24.555Z",
+ "aggiornato": "2026-12-22T14:01:30.077Z",
  "fonti": [
   {
    "id": "tm",
    "nome": "Ticketmaster",
    "ok": true,
    "eventi": 490,
-   "secondi": 7
+   "secondi": 8
   },
   {
    "id": "to",
    "nome": "TicketOne",
    "ok": true,
-   "eventi": 3370,
-   "secondi": 130
+   "eventi": 3383,
+   "secondi": 118
   },
   {
    "id": "vt",
@@ -26,15 +26,15 @@
    "id": "bigl",
    "nome": "Altre biglietterie (DICE, Ticketsms, Mailticket, Do It Yourself)",
    "ok": true,
-   "eventi": 69,
-   "secondi": 61
+   "eventi": 76,
+   "secondi": 74
   },
   {
    "id": "web",
    "nome": "Siti di locali, palazzetti e festival",
    "ok": true,
-   "eventi": 92,
-   "secondi": 184
+   "eventi": 91,
+   "secondi": 156
   },
   {
    "id": "bit",
@@ -44,11 +44,11 @@
    "eventi": 0
   }
  ],
- "eventi": 2940,
- "confrontabili": 785,
+ "eventi": 2955,
+ "confrontabili": 788,
  "nuoviPreferiti": 0,
  "avvisiInviati": 0,
- "durataSecondi": 497,
+ "durataSecondi": 476,
  "pagine": [
   {
    "fonte": "vivaticket",
@@ -59,15 +59,15 @@
   {
    "fonte": "biglietterie",
    "url": "https://dice.fm/browse/milano-5d68e89f7f285e094f60b00e/music/gig",
-   "eventi": 23,
-   "link": 23
+   "eventi": 22,
+   "link": 22
   },
   {
    "fonte": "biglietterie",
    "url": "https://www.mailticket.it/",
-   "eventi": 43,
-   "link": 43,
-   "riserva": 43
+   "eventi": 51,
+   "link": 51,
+   "riserva": 51
   },
   {
    "fonte": "biglietterie",
@@ -132,8 +132,8 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 668971,
-    "linkInterni": 91,
+    "byte": 658724,
+    "linkInterni": 89,
     "esempi": [
      "/eventi/",
      "/feed/",
@@ -243,8 +243,8 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 428284,
-    "linkInterni": 49,
+    "byte": 433288,
+    "linkInterni": 50,
     "esempi": [
      "/_next/static/css/1bc24c9b26800efe.css",
      "/_next/static/css/4b1c4e0e9eb5f06f.css",
@@ -292,7 +292,7 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 189639,
+    "byte": 189637,
     "linkInterni": 39,
     "esempi": [
      "/xmlrpc.php",
@@ -344,9 +344,9 @@
    "fonte": "siti",
    "url": "https://www.teatrolafenice.it/event-category/concerti-2026-27/",
    "regione": "Veneto",
-   "eventi": 24,
-   "link": 24,
-   "riserva": 24
+   "eventi": 23,
+   "link": 23,
+   "riserva": 23
   },
   {
    "fonte": "siti",
@@ -356,7 +356,7 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 237849,
+    "byte": 237910,
     "linkInterni": 58,
     "esempi": [
      "/wp-json/oembed/1.0/embed",
@@ -460,7 +460,7 @@
   "ticketone": [
    {
     "richieste": 199,
-    "eventi": 3370,
+    "eventi": 3383,
     "giorniPieni": 0
    }
   ]
