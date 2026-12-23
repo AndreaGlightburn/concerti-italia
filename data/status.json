@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-22T23:07:21.106Z",
+ "aggiornato": "2026-12-23T06:00:28.011Z",
  "fonti": [
   {
    "id": "tm",
@@ -12,8 +12,8 @@
    "id": "to",
    "nome": "TicketOne",
    "ok": true,
-   "eventi": 3399,
-   "secondi": 119
+   "eventi": 3371,
+   "secondi": 125
   },
   {
    "id": "vt",
@@ -27,14 +27,14 @@
    "nome": "Altre biglietterie (DICE, Ticketsms, Mailticket, Do It Yourself)",
    "ok": true,
    "eventi": 76,
-   "secondi": 69
+   "secondi": 76
   },
   {
    "id": "web",
    "nome": "Siti di locali, palazzetti e festival",
    "ok": true,
    "eventi": 91,
-   "secondi": 150
+   "secondi": 229
   },
   {
    "id": "bit",
@@ -44,11 +44,11 @@
    "eventi": 0
   }
  ],
- "eventi": 2969,
- "confrontabili": 790,
+ "eventi": 2946,
+ "confrontabili": 789,
  "nuoviPreferiti": 0,
  "avvisiInviati": 0,
- "durataSecondi": 460,
+ "durataSecondi": 552,
  "pagine": [
   {
    "fonte": "vivaticket",
@@ -198,42 +198,7 @@
    "url": "https://www.teatroarcimboldi.it/",
    "regione": "Lombardia",
    "eventi": 0,
-   "link": 0,
-   "nota": "nessun evento né link a eventi trovati",
-   "diag": {
-    "byte": 455766,
-    "linkInterni": 109,
-    "esempi": [
-     "/feed/",
-     "/comments/feed/",
-     "/wp-json/oembed/1.0/embed",
-     "/wp-content/plugins/album-and-image-gallery-plus-lightbox-pro/assets/css/magnific-popup.css",
-     "/wp-content/plugins/album-and-image-gallery-plus-lightbox-pro/assets/css/lightbox.css",
-     "/wp-content/plugins/album-and-image-gallery-plus-lightbox-pro/assets/css/slick.css",
-     "/wp-content/plugins/album-and-image-gallery-plus-lightbox-pro/assets/css/aigpl-pro-public.min.css",
-     "/wp-content/plugins/contact-form-7/includes/css/styles.css",
-     "/wp-content/plugins/custom-related-posts/dist/public.css",
-     "/wp-content/plugins/parcheggio-partner/lib/dependencies/css/bootstrap.css",
-     "/wp-content/plugins/parcheggio-partner/lib/dist/css/bootstrap-slider.css",
-     "/wp-content/plugins/parcheggio-partner/lib/select/css/bootstrap-select.min.css",
-     "/wp-content/plugins/parcheggio-partner/lib/autocomplete/easy-autocomplete.css",
-     "/wp-content/plugins/parcheggio-partner/timepicker/css/bootstrap-timepicker.css",
-     "/wp-content/plugins/parcheggio-partner/custom.css",
-     "/wp-content/plugins/popup-builder/public/css/theme.css",
-     "/wp-content/plugins/salient-nectar-slider/css/nectar-slider.css",
-     "/wp-content/uploads/useanyfont/uaf.css",
-     "/wp-content/plugins/profile-builder/assets/css/placeholder-labels.css",
-     "/wp-content/themes/TEatro/css/font-awesome.min.css",
-     "/wp-content/themes/TEatro/css/grid-system.css",
-     "/wp-content/themes/TEatro/css/style.css",
-     "/wp-content/themes/TEatro/css/header/header-secondary-nav.css",
-     "/wp-content/themes/TEatro/css/off-canvas/simple-dropdown.css",
-     "/wp-content/themes/TEatro/css/elements/element-fancy-box.css"
-    ],
-    "ldJson": 1,
-    "ticketone": [],
-    "vivaticket": []
-   }
+   "errore": "rete: fetch failed"
   },
   {
    "fonte": "siti",
@@ -292,7 +257,7 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 189637,
+    "byte": 184420,
     "linkInterni": 39,
     "esempi": [
      "/xmlrpc.php",
@@ -353,44 +318,7 @@
    "url": "https://www.amamusicfestival.com/",
    "regione": "Veneto",
    "eventi": 0,
-   "link": 0,
-   "nota": "nessun evento né link a eventi trovati",
-   "diag": {
-    "byte": 237910,
-    "linkInterni": 58,
-    "esempi": [
-     "/wp-json/oembed/1.0/embed",
-     "/wp-content/mu-plugins/ama-header/assets/ama-header.css",
-     "/wp-content/plugins/jet-smart-filters/assets/css/early.css",
-     "/wp-content/plugins/sitepress-multilingual-cms/templates/language-switchers/legacy-list-horizontal/style.min.css",
-     "/wp-content/plugins/complianz-gdpr-premium/assets/css/cookieblocker.min.css",
-     "/wp-content/plugins/pojo-accessibility/assets/build/fonts.css",
-     "/wp-content/plugins/pojo-accessibility/assets/build/skip-link.css",
-     "/wp-content/themes/hello-elementor/assets/css/reset.css",
-     "/wp-content/themes/hello-elementor/assets/css/theme.css",
-     "/wp-content/themes/hello-elementor/assets/css/header-footer.css",
-     "/wp-content/plugins/elementor/assets/lib/eicons/css/elementor-icons.min.css",
-     "/wp-content/plugins/elementor/assets/css/frontend.min.css",
-     "/wp-content/plugins/elementor/assets/css/widget-heading.min.css",
-     "/wp-content/plugins/elementor-pro/assets/css/widget-form.min.css",
-     "/wp-content/uploads/elementor/css/base-desktop.css",
-     "/wp-content/uploads/elementor/css/default-desktop.css",
-     "/wp-content/uploads/elementor/css/global-18-frontend-desktop.css",
-     "/wp-content/uploads/elementor/css/local-18329-frontend-desktop.css",
-     "/wp-content/uploads/elementor/css/local-18-frontend-desktop.css",
-     "/wp-content/uploads/elementor/css/local-18277-frontend-desktop.css",
-     "/wp-content/uploads/elementor/css/default-tablet.css",
-     "/wp-content/uploads/elementor/css/global-18-frontend-tablet.css",
-     "/wp-content/uploads/elementor/css/local-18329-frontend-tablet.css",
-     "/wp-content/uploads/elementor/css/local-18-frontend-tablet.css",
-     "/wp-content/uploads/elementor/css/local-18277-frontend-tablet.css"
-    ],
-    "ldJson": 1,
-    "ticketone": [],
-    "vivaticket": [
-     "vivaticket.com/it/"
-    ]
-   }
+   "errore": "rete: fetch failed"
   },
   {
    "fonte": "siti",
@@ -459,8 +387,8 @@
  "diagnostica": {
   "ticketone": [
    {
-    "richieste": 199,
-    "eventi": 3399,
+    "richieste": 207,
+    "eventi": 3371,
     "giorniPieni": 0
    }
   ]
