@@ -1,19 +1,19 @@
 {
- "aggiornato": "2026-12-23T06:00:28.011Z",
+ "aggiornato": "2026-12-23T13:49:25.132Z",
  "fonti": [
   {
    "id": "tm",
    "nome": "Ticketmaster",
    "ok": true,
-   "eventi": 491,
+   "eventi": 500,
    "secondi": 7
   },
   {
    "id": "to",
    "nome": "TicketOne",
    "ok": true,
-   "eventi": 3371,
-   "secondi": 125
+   "eventi": 3383,
+   "secondi": 138
   },
   {
    "id": "vt",
@@ -26,15 +26,15 @@
    "id": "bigl",
    "nome": "Altre biglietterie (DICE, Ticketsms, Mailticket, Do It Yourself)",
    "ok": true,
-   "eventi": 76,
-   "secondi": 76
+   "eventi": 77,
+   "secondi": 70
   },
   {
    "id": "web",
    "nome": "Siti di locali, palazzetti e festival",
    "ok": true,
    "eventi": 91,
-   "secondi": 229
+   "secondi": 149
   },
   {
    "id": "bit",
@@ -44,11 +44,11 @@
    "eventi": 0
   }
  ],
- "eventi": 2946,
- "confrontabili": 789,
+ "eventi": 2958,
+ "confrontabili": 791,
  "nuoviPreferiti": 0,
  "avvisiInviati": 0,
- "durataSecondi": 552,
+ "durataSecondi": 467,
  "pagine": [
   {
    "fonte": "vivaticket",
@@ -65,9 +65,9 @@
   {
    "fonte": "biglietterie",
    "url": "https://www.mailticket.it/",
-   "eventi": 51,
-   "link": 51,
-   "riserva": 51
+   "eventi": 52,
+   "link": 52,
+   "riserva": 52
   },
   {
    "fonte": "biglietterie",
@@ -76,7 +76,7 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 137165,
+    "byte": 137089,
     "linkInterni": 42,
     "esempi": [
      "/favicon.ico",
@@ -132,21 +132,21 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 658724,
-    "linkInterni": 89,
+    "byte": 660153,
+    "linkInterni": 90,
     "esempi": [
      "/eventi/",
      "/feed/",
      "/comments/feed/",
      "/wp-json/oembed/1.0/embed",
      "/wp-content/plugins/accessibility-onetap/assets/css/accessibility-onetap-front-end.min.css",
-     "/wp-content/cache/wpfc-minified/q963lzix/4bxnd.css",
+     "/wp-content/cache/wpfc-minified/q963lzix/7a6d.css",
      "/wp-content/plugins/accessibility-onetap/assets/fonts/eicons/css/elementor-icons.min.css",
-     "/wp-content/cache/wpfc-minified/qt1ajq4s/4bxnd.css",
+     "/wp-content/cache/wpfc-minified/qt1ajq4s/7a6d.css",
      "/wp-content/plugins/complianz-gdpr/assets/css/cookieblocker.min.css",
      "/wp-content/uploads/complianz/css/banner-1-optin.css",
      "/wp-content/uploads/fusion-styles/0f2e095312dceef02b24767bd76a32f7.min.css",
-     "/wp-content/cache/wpfc-minified/ln9eo4lc/4bxob.css",
+     "/wp-content/cache/wpfc-minified/ln9eo4lc/7dtl.css",
      "/wp-json/",
      "/wp-json/wp/v2/pages/795",
      "/xmlrpc.php",
@@ -198,7 +198,16 @@
    "url": "https://www.teatroarcimboldi.it/",
    "regione": "Lombardia",
    "eventi": 0,
-   "errore": "rete: fetch failed"
+   "link": 0,
+   "nota": "nessun evento né link a eventi trovati",
+   "diag": {
+    "byte": 166,
+    "linkInterni": 0,
+    "esempi": [],
+    "ldJson": 0,
+    "ticketone": [],
+    "vivaticket": []
+   }
   },
   {
    "fonte": "siti",
@@ -318,7 +327,16 @@
    "url": "https://www.amamusicfestival.com/",
    "regione": "Veneto",
    "eventi": 0,
-   "errore": "rete: fetch failed"
+   "link": 0,
+   "nota": "nessun evento né link a eventi trovati",
+   "diag": {
+    "byte": 166,
+    "linkInterni": 0,
+    "esempi": [],
+    "ldJson": 0,
+    "ticketone": [],
+    "vivaticket": []
+   }
   },
   {
    "fonte": "siti",
@@ -367,11 +385,11 @@
      "microdata": false,
      "og": [],
      "date": [
-      "5.0.59",
-      "5.0.59",
-      "5.0.59",
-      "5.0.59",
-      "5.0.59"
+      "5.0.60",
+      "5.0.60",
+      "5.0.60",
+      "5.0.60",
+      "5.0.60"
      ]
     }
    }
@@ -388,7 +406,7 @@
   "ticketone": [
    {
     "richieste": 207,
-    "eventi": 3371,
+    "eventi": 3383,
     "giorniPieni": 0
    }
   ]
