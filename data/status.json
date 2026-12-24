@@ -1,25 +1,25 @@
 {
- "aggiornato": "2026-12-24T06:05:10.277Z",
+ "aggiornato": "2026-12-24T13:54:00.677Z",
  "fonti": [
   {
    "id": "tm",
    "nome": "Ticketmaster",
    "ok": true,
-   "eventi": 499,
+   "eventi": 498,
    "secondi": 7
   },
   {
    "id": "to",
    "nome": "TicketOne",
    "ok": true,
-   "eventi": 3385,
-   "secondi": 94
+   "eventi": 3392,
+   "secondi": 105
   },
   {
    "id": "vt",
    "nome": "Vivaticket",
    "ok": false,
-   "errore": "1 pagine in errore: https://www.vivaticket.com/it/category/concerti/ → rete: The operation was aborted due to timeout",
+   "errore": "1 pagine in errore: https://www.vivaticket.com/it/category/concerti/ → rete: fetch failed",
    "eventi": 0
   },
   {
@@ -27,14 +27,14 @@
    "nome": "Altre biglietterie (DICE, Ticketsms, Mailticket, Do It Yourself)",
    "ok": true,
    "eventi": 76,
-   "secondi": 68
+   "secondi": 69
   },
   {
    "id": "web",
    "nome": "Siti di locali, palazzetti e festival",
    "ok": true,
    "eventi": 91,
-   "secondi": 145
+   "secondi": 155
   },
   {
    "id": "bit",
@@ -44,17 +44,17 @@
    "eventi": 0
   }
  ],
- "eventi": 2955,
- "confrontabili": 798,
+ "eventi": 2961,
+ "confrontabili": 799,
  "nuoviPreferiti": 0,
  "avvisiInviati": 0,
- "durataSecondi": 445,
+ "durataSecondi": 446,
  "pagine": [
   {
    "fonte": "vivaticket",
    "url": "https://www.vivaticket.com/it/category/concerti/",
    "eventi": 0,
-   "errore": "rete: The operation was aborted due to timeout"
+   "errore": "rete: fetch failed"
   },
   {
    "fonte": "biglietterie",
@@ -76,8 +76,8 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 137089,
-    "linkInterni": 42,
+    "byte": 150054,
+    "linkInterni": 43,
     "esempi": [
      "/favicon.ico",
      "/css/jquery-ui.css",
@@ -201,7 +201,7 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 455766,
+    "byte": 455685,
     "linkInterni": 109,
     "esempi": [
      "/feed/",
@@ -460,7 +460,7 @@
   "ticketone": [
    {
     "richieste": 193,
-    "eventi": 3385,
+    "eventi": 3392,
     "giorniPieni": 0
    }
   ]
