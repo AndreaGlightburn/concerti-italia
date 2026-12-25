@@ -1,11 +1,11 @@
 {
- "aggiornato": "2026-12-25T13:47:55.673Z",
+ "aggiornato": "2026-12-25T22:55:57.340Z",
  "fonti": [
   {
    "id": "tm",
    "nome": "Ticketmaster",
    "ok": true,
-   "eventi": 498,
+   "eventi": 496,
    "secondi": 7
   },
   {
@@ -13,7 +13,7 @@
    "nome": "TicketOne",
    "ok": true,
    "eventi": 3396,
-   "secondi": 120
+   "secondi": 113
   },
   {
    "id": "vt",
@@ -27,14 +27,14 @@
    "nome": "Altre biglietterie (DICE, Ticketsms, Mailticket, Do It Yourself)",
    "ok": true,
    "eventi": 75,
-   "secondi": 70
+   "secondi": 63
   },
   {
    "id": "web",
    "nome": "Siti di locali, palazzetti e festival",
    "ok": true,
    "eventi": 91,
-   "secondi": 170
+   "secondi": 188
   },
   {
    "id": "bit",
@@ -44,11 +44,11 @@
    "eventi": 0
   }
  ],
- "eventi": 2964,
- "confrontabili": 799,
+ "eventi": 2963,
+ "confrontabili": 798,
  "nuoviPreferiti": 0,
  "avvisiInviati": 0,
- "durataSecondi": 483,
+ "durataSecondi": 489,
  "pagine": [
   {
    "fonte": "vivaticket",
@@ -243,7 +243,7 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 426337,
+    "byte": 426173,
     "linkInterni": 49,
     "esempi": [
      "/_next/static/css/1bc24c9b26800efe.css",
@@ -289,42 +289,7 @@
    "url": "https://www.liveclub.it/",
    "regione": "Lombardia",
    "eventi": 0,
-   "link": 0,
-   "nota": "nessun evento né link a eventi trovati",
-   "diag": {
-    "byte": 188986,
-    "linkInterni": 39,
-    "esempi": [
-     "/xmlrpc.php",
-     "/feed/",
-     "/wp-json/oembed/1.0/embed",
-     "/wp-content/plugins/click-to-chat-for-whatsapp/new/inc/assets/css/main.css",
-     "/wp-content/plugins/buf-eventi/assets/front.css",
-     "/wp-content/themes/pro/framework/dist/css/site/stacks/integrity-light.css",
-     "/wp-content/plugins/add-search-to-menu/public/css/ivory-search.min.css",
-     "/wp-json/",
-     "/wp-json/wp/v2/pages/7",
-     "/wp-content/uploads/2020/04/cropped-live-fav-32x32.png",
-     "/wp-content/uploads/2020/04/cropped-live-fav-192x192.png",
-     "/wp-content/uploads/2020/04/cropped-live-fav-180x180.png",
-     "/wp-content/plugins/add-search-to-menu/public/css/ivory-ajax-search.min.css",
-     "/wp-content/plugins/user-registration/assets/css/sweetalert2/sweetalert2.min.css",
-     "/wp-content/plugins/user-registration/assets/css/user-registration.css",
-     "/wp-content/plugins/user-registration/assets/css/ltr_only_support.css",
-     "/wp-includes/css/dashicons.min.css",
-     "/wp-content/plugins/user-registration/assets/css/user-registration-smallscreen.css",
-     "/wp-content/plugins/overlay-news-grid/assets/css/grid.css",
-     "/chi-siamo/",
-     "/eventi/",
-     "/info/",
-     "/news/",
-     "/foto/",
-     "/contatti/"
-    ],
-    "ldJson": 0,
-    "ticketone": [],
-    "vivaticket": []
-   }
+   "errore": "rete: fetch failed"
   },
   {
    "fonte": "siti",
@@ -400,7 +365,7 @@
    "link": 5,
    "nota": "pagine evento senza dati strutturati",
    "diag": {
-    "byte": 88968,
+    "byte": 88976,
     "linkInterni": 55,
     "esempi": [
      "/it/festival/musica",
@@ -434,7 +399,7 @@
     "vivaticket": [],
     "primoEvento": {
      "url": "https://www.operaestate.it/it/festival/bmotion/danza",
-     "byte": 94911,
+     "byte": 94919,
      "ldJson": 3,
      "microdata": false,
      "og": [],
