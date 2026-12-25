@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-25T06:00:14.706Z",
+ "aggiornato": "2026-12-25T13:47:55.673Z",
  "fonti": [
   {
    "id": "tm",
@@ -13,7 +13,7 @@
    "nome": "TicketOne",
    "ok": true,
    "eventi": 3396,
-   "secondi": 97
+   "secondi": 120
   },
   {
    "id": "vt",
@@ -27,14 +27,14 @@
    "nome": "Altre biglietterie (DICE, Ticketsms, Mailticket, Do It Yourself)",
    "ok": true,
    "eventi": 75,
-   "secondi": 68
+   "secondi": 70
   },
   {
    "id": "web",
    "nome": "Siti di locali, palazzetti e festival",
    "ok": true,
    "eventi": 91,
-   "secondi": 145
+   "secondi": 170
   },
   {
    "id": "bit",
@@ -44,11 +44,11 @@
    "eventi": 0
   }
  ],
- "eventi": 2963,
+ "eventi": 2964,
  "confrontabili": 799,
  "nuoviPreferiti": 0,
  "avvisiInviati": 0,
- "durataSecondi": 418,
+ "durataSecondi": 483,
  "pagine": [
   {
    "fonte": "vivaticket",
@@ -201,10 +201,36 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 168,
-    "linkInterni": 0,
-    "esempi": [],
-    "ldJson": 0,
+    "byte": 455685,
+    "linkInterni": 109,
+    "esempi": [
+     "/feed/",
+     "/comments/feed/",
+     "/wp-json/oembed/1.0/embed",
+     "/wp-content/plugins/album-and-image-gallery-plus-lightbox-pro/assets/css/magnific-popup.css",
+     "/wp-content/plugins/album-and-image-gallery-plus-lightbox-pro/assets/css/lightbox.css",
+     "/wp-content/plugins/album-and-image-gallery-plus-lightbox-pro/assets/css/slick.css",
+     "/wp-content/plugins/album-and-image-gallery-plus-lightbox-pro/assets/css/aigpl-pro-public.min.css",
+     "/wp-content/plugins/contact-form-7/includes/css/styles.css",
+     "/wp-content/plugins/custom-related-posts/dist/public.css",
+     "/wp-content/plugins/parcheggio-partner/lib/dependencies/css/bootstrap.css",
+     "/wp-content/plugins/parcheggio-partner/lib/dist/css/bootstrap-slider.css",
+     "/wp-content/plugins/parcheggio-partner/lib/select/css/bootstrap-select.min.css",
+     "/wp-content/plugins/parcheggio-partner/lib/autocomplete/easy-autocomplete.css",
+     "/wp-content/plugins/parcheggio-partner/timepicker/css/bootstrap-timepicker.css",
+     "/wp-content/plugins/parcheggio-partner/custom.css",
+     "/wp-content/plugins/popup-builder/public/css/theme.css",
+     "/wp-content/plugins/salient-nectar-slider/css/nectar-slider.css",
+     "/wp-content/uploads/useanyfont/uaf.css",
+     "/wp-content/plugins/profile-builder/assets/css/placeholder-labels.css",
+     "/wp-content/themes/TEatro/css/font-awesome.min.css",
+     "/wp-content/themes/TEatro/css/grid-system.css",
+     "/wp-content/themes/TEatro/css/style.css",
+     "/wp-content/themes/TEatro/css/header/header-secondary-nav.css",
+     "/wp-content/themes/TEatro/css/off-canvas/simple-dropdown.css",
+     "/wp-content/themes/TEatro/css/elements/element-fancy-box.css"
+    ],
+    "ldJson": 1,
     "ticketone": [],
     "vivaticket": []
    }
@@ -330,12 +356,40 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 168,
-    "linkInterni": 0,
-    "esempi": [],
-    "ldJson": 0,
+    "byte": 237908,
+    "linkInterni": 58,
+    "esempi": [
+     "/wp-json/oembed/1.0/embed",
+     "/wp-content/mu-plugins/ama-header/assets/ama-header.css",
+     "/wp-content/plugins/jet-smart-filters/assets/css/early.css",
+     "/wp-content/plugins/sitepress-multilingual-cms/templates/language-switchers/legacy-list-horizontal/style.min.css",
+     "/wp-content/plugins/complianz-gdpr-premium/assets/css/cookieblocker.min.css",
+     "/wp-content/plugins/pojo-accessibility/assets/build/fonts.css",
+     "/wp-content/plugins/pojo-accessibility/assets/build/skip-link.css",
+     "/wp-content/themes/hello-elementor/assets/css/reset.css",
+     "/wp-content/themes/hello-elementor/assets/css/theme.css",
+     "/wp-content/themes/hello-elementor/assets/css/header-footer.css",
+     "/wp-content/plugins/elementor/assets/lib/eicons/css/elementor-icons.min.css",
+     "/wp-content/plugins/elementor/assets/css/frontend.min.css",
+     "/wp-content/plugins/elementor/assets/css/widget-heading.min.css",
+     "/wp-content/plugins/elementor-pro/assets/css/widget-form.min.css",
+     "/wp-content/uploads/elementor/css/base-desktop.css",
+     "/wp-content/uploads/elementor/css/default-desktop.css",
+     "/wp-content/uploads/elementor/css/global-18-frontend-desktop.css",
+     "/wp-content/uploads/elementor/css/local-18329-frontend-desktop.css",
+     "/wp-content/uploads/elementor/css/local-18-frontend-desktop.css",
+     "/wp-content/uploads/elementor/css/local-18277-frontend-desktop.css",
+     "/wp-content/uploads/elementor/css/default-tablet.css",
+     "/wp-content/uploads/elementor/css/global-18-frontend-tablet.css",
+     "/wp-content/uploads/elementor/css/local-18329-frontend-tablet.css",
+     "/wp-content/uploads/elementor/css/local-18-frontend-tablet.css",
+     "/wp-content/uploads/elementor/css/local-18277-frontend-tablet.css"
+    ],
+    "ldJson": 1,
     "ticketone": [],
-    "vivaticket": []
+    "vivaticket": [
+     "vivaticket.com/it/"
+    ]
    }
   },
   {
@@ -346,7 +400,7 @@
    "link": 5,
    "nota": "pagine evento senza dati strutturati",
    "diag": {
-    "byte": 88976,
+    "byte": 88968,
     "linkInterni": 55,
     "esempi": [
      "/it/festival/musica",
@@ -380,7 +434,7 @@
     "vivaticket": [],
     "primoEvento": {
      "url": "https://www.operaestate.it/it/festival/bmotion/danza",
-     "byte": 94919,
+     "byte": 94911,
      "ldJson": 3,
      "microdata": false,
      "og": [],
