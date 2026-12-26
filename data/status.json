@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-26T05:54:14.870Z",
+ "aggiornato": "2026-12-26T13:03:41.316Z",
  "fonti": [
   {
    "id": "tm",
@@ -13,7 +13,7 @@
    "nome": "TicketOne",
    "ok": true,
    "eventi": 3389,
-   "secondi": 114
+   "secondi": 94
   },
   {
    "id": "vt",
@@ -27,14 +27,14 @@
    "nome": "Altre biglietterie (DICE, Ticketsms, Mailticket, Do It Yourself)",
    "ok": true,
    "eventi": 74,
-   "secondi": 69
+   "secondi": 67
   },
   {
    "id": "web",
    "nome": "Siti di locali, palazzetti e festival",
    "ok": true,
    "eventi": 91,
-   "secondi": 159
+   "secondi": 149
   },
   {
    "id": "bit",
@@ -48,7 +48,7 @@
  "confrontabili": 797,
  "nuoviPreferiti": 0,
  "avvisiInviati": 0,
- "durataSecondi": 458,
+ "durataSecondi": 418,
  "pagine": [
   {
    "fonte": "vivaticket",
