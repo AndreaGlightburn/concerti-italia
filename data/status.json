@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-26T21:50:18.367Z",
+ "aggiornato": "2026-12-27T05:46:08.554Z",
  "fonti": [
   {
    "id": "tm",
@@ -12,8 +12,8 @@
    "id": "to",
    "nome": "TicketOne",
    "ok": true,
-   "eventi": 3389,
-   "secondi": 125
+   "eventi": 3368,
+   "secondi": 121
   },
   {
    "id": "vt",
@@ -27,14 +27,14 @@
    "nome": "Altre biglietterie (DICE, Ticketsms, Mailticket, Do It Yourself)",
    "ok": true,
    "eventi": 74,
-   "secondi": 67
+   "secondi": 69
   },
   {
    "id": "web",
    "nome": "Siti di locali, palazzetti e festival",
    "ok": true,
-   "eventi": 91,
-   "secondi": 164
+   "eventi": 92,
+   "secondi": 193
   },
   {
    "id": "bit",
@@ -44,11 +44,11 @@
    "eventi": 0
   }
  ],
- "eventi": 2954,
- "confrontabili": 797,
+ "eventi": 2938,
+ "confrontabili": 794,
  "nuoviPreferiti": 0,
  "avvisiInviati": 0,
- "durataSecondi": 478,
+ "durataSecondi": 502,
  "pagine": [
   {
    "fonte": "vivaticket",
@@ -189,9 +189,9 @@
    "fonte": "siti",
    "url": "https://www.bluenotemilano.com/",
    "regione": "Lombardia",
-   "eventi": 8,
-   "link": 9,
-   "riserva": 8
+   "eventi": 9,
+   "link": 11,
+   "riserva": 9
   },
   {
    "fonte": "siti",
@@ -243,8 +243,8 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 426173,
-    "linkInterni": 49,
+    "byte": 412199,
+    "linkInterni": 48,
     "esempi": [
      "/_next/static/css/1bc24c9b26800efe.css",
      "/_next/static/css/4b1c4e0e9eb5f06f.css",
@@ -265,12 +265,12 @@
      "/latuavisita",
      "/PARTNERSHIP",
      "/tempolibero",
-     "/all-events/numia-vero-volley-milano-vs-igor-gorgonzola-novara-tickets-ae1716809",
      "/all-events/armani-olimpia-milano-vs-maxima-roma-tickets-ae1718408",
      "/all-events/armani-olimpia-milano-vs-openjobmetis-varese-tickets-ae1718409",
      "/all-events/armani-olimpia-milano-vs-hapoel-ibi-tel-aviv-tickets-ae1718413",
      "/all-events/armani-olimpia-milano-vs-ldlc-asvel-villeurbanne-tickets-ae1718414",
-     "/all-events/armani-olimpia-milano-vs-napoli-basketball-tickets-ae1718415"
+     "/all-events/armani-olimpia-milano-vs-napoli-basketball-tickets-ae1718415",
+     "/all-events/numia-vero-volley-milano-vs-savino-del-bene-scandicci-tickets-ae1719188"
     ],
     "ldJson": 0,
     "ticketone": [],
@@ -292,7 +292,7 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 188986,
+    "byte": 188965,
     "linkInterni": 39,
     "esempi": [
      "/xmlrpc.php",
@@ -459,8 +459,8 @@
  "diagnostica": {
   "ticketone": [
    {
-    "richieste": 193,
-    "eventi": 3389,
+    "richieste": 207,
+    "eventi": 3368,
     "giorniPieni": 0
    }
   ]
