@@ -1,19 +1,19 @@
 {
- "aggiornato": "2026-12-27T22:16:18.901Z",
+ "aggiornato": "2026-12-28T06:34:27.570Z",
  "fonti": [
   {
    "id": "tm",
    "nome": "Ticketmaster",
    "ok": true,
-   "eventi": 492,
-   "secondi": 8
+   "eventi": 493,
+   "secondi": 7
   },
   {
    "id": "to",
    "nome": "TicketOne",
    "ok": true,
-   "eventi": 3369,
-   "secondi": 124
+   "eventi": 3346,
+   "secondi": 136
   },
   {
    "id": "vt",
@@ -27,14 +27,14 @@
    "nome": "Altre biglietterie (DICE, Ticketsms, Mailticket, Do It Yourself)",
    "ok": true,
    "eventi": 74,
-   "secondi": 63
+   "secondi": 73
   },
   {
    "id": "web",
    "nome": "Siti di locali, palazzetti e festival",
    "ok": true,
    "eventi": 92,
-   "secondi": 155
+   "secondi": 199
   },
   {
    "id": "bit",
@@ -44,11 +44,11 @@
    "eventi": 0
   }
  ],
- "eventi": 2939,
- "confrontabili": 793,
+ "eventi": 2922,
+ "confrontabili": 790,
  "nuoviPreferiti": 0,
  "avvisiInviati": 0,
- "durataSecondi": 461,
+ "durataSecondi": 529,
  "pagine": [
   {
    "fonte": "vivaticket",
@@ -243,8 +243,8 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 412199,
-    "linkInterni": 48,
+    "byte": 399766,
+    "linkInterni": 47,
     "esempi": [
      "/_next/static/css/1bc24c9b26800efe.css",
      "/_next/static/css/4b1c4e0e9eb5f06f.css",
@@ -265,12 +265,12 @@
      "/latuavisita",
      "/PARTNERSHIP",
      "/tempolibero",
-     "/all-events/armani-olimpia-milano-vs-maxima-roma-tickets-ae1718408",
      "/all-events/armani-olimpia-milano-vs-openjobmetis-varese-tickets-ae1718409",
      "/all-events/armani-olimpia-milano-vs-hapoel-ibi-tel-aviv-tickets-ae1718413",
      "/all-events/armani-olimpia-milano-vs-ldlc-asvel-villeurbanne-tickets-ae1718414",
      "/all-events/armani-olimpia-milano-vs-napoli-basketball-tickets-ae1718415",
-     "/all-events/numia-vero-volley-milano-vs-savino-del-bene-scandicci-tickets-ae1719188"
+     "/all-events/numia-vero-volley-milano-vs-savino-del-bene-scandicci-tickets-ae1719188",
+     "/all-events/nothing-but-thieves-tickets-ae467668"
     ],
     "ldJson": 0,
     "ticketone": [],
@@ -459,8 +459,8 @@
  "diagnostica": {
   "ticketone": [
    {
-    "richieste": 207,
-    "eventi": 3369,
+    "richieste": 191,
+    "eventi": 3346,
     "giorniPieni": 0
    }
   ]
