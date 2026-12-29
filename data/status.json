@@ -1,19 +1,19 @@
 {
- "aggiornato": "2026-12-29T07:07:46.446Z",
+ "aggiornato": "2026-12-29T19:58:01.521Z",
  "fonti": [
   {
    "id": "tm",
    "nome": "Ticketmaster",
    "ok": true,
    "eventi": 500,
-   "secondi": 6
+   "secondi": 7
   },
   {
    "id": "to",
    "nome": "TicketOne",
    "ok": true,
-   "eventi": 3356,
-   "secondi": 113
+   "eventi": 3378,
+   "secondi": 133
   },
   {
    "id": "vt",
@@ -26,15 +26,15 @@
    "id": "bigl",
    "nome": "Altre biglietterie (DICE, Ticketsms, Mailticket, Do It Yourself)",
    "ok": true,
-   "eventi": 73,
-   "secondi": 64
+   "eventi": 79,
+   "secondi": 72
   },
   {
    "id": "web",
    "nome": "Siti di locali, palazzetti e festival",
    "ok": true,
    "eventi": 92,
-   "secondi": 147
+   "secondi": 186
   },
   {
    "id": "bit",
@@ -44,11 +44,11 @@
    "eventi": 0
   }
  ],
- "eventi": 2927,
- "confrontabili": 795,
+ "eventi": 2948,
+ "confrontabili": 799,
  "nuoviPreferiti": 0,
  "avvisiInviati": 0,
- "durataSecondi": 435,
+ "durataSecondi": 526,
  "pagine": [
   {
    "fonte": "vivaticket",
@@ -65,9 +65,9 @@
   {
    "fonte": "biglietterie",
    "url": "https://www.mailticket.it/",
-   "eventi": 48,
-   "link": 48,
-   "riserva": 48
+   "eventi": 54,
+   "link": 54,
+   "riserva": 54
   },
   {
    "fonte": "biglietterie",
@@ -76,8 +76,8 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 150127,
-    "linkInterni": 43,
+    "byte": 150254,
+    "linkInterni": 44,
     "esempi": [
      "/favicon.ico",
      "/css/jquery-ui.css",
@@ -201,7 +201,7 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 455685,
+    "byte": 455683,
     "linkInterni": 109,
     "esempi": [
      "/feed/",
@@ -460,7 +460,7 @@
   "ticketone": [
    {
     "richieste": 197,
-    "eventi": 3356,
+    "eventi": 3378,
     "giorniPieni": 0
    }
   ]
