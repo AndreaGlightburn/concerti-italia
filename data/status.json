@@ -1,19 +1,19 @@
 {
- "aggiornato": "2026-12-31T06:22:25.495Z",
+ "aggiornato": "2026-12-31T19:51:22.836Z",
  "fonti": [
   {
    "id": "tm",
    "nome": "Ticketmaster",
    "ok": true,
-   "eventi": 500,
-   "secondi": 7
+   "eventi": 502,
+   "secondi": 8
   },
   {
    "id": "to",
    "nome": "TicketOne",
    "ok": true,
-   "eventi": 3360,
-   "secondi": 112
+   "eventi": 3361,
+   "secondi": 118
   },
   {
    "id": "vt",
@@ -26,15 +26,15 @@
    "id": "bigl",
    "nome": "Altre biglietterie (DICE, Ticketsms, Mailticket, Do It Yourself)",
    "ok": true,
-   "eventi": 79,
-   "secondi": 82
+   "eventi": 80,
+   "secondi": 74
   },
   {
    "id": "web",
    "nome": "Siti di locali, palazzetti e festival",
    "ok": true,
    "eventi": 92,
-   "secondi": 224
+   "secondi": 150
   },
   {
    "id": "bit",
@@ -44,11 +44,11 @@
    "eventi": 0
   }
  ],
- "eventi": 2939,
+ "eventi": 2943,
  "confrontabili": 795,
  "nuoviPreferiti": 0,
  "avvisiInviati": 0,
- "durataSecondi": 536,
+ "durataSecondi": 468,
  "pagine": [
   {
    "fonte": "vivaticket",
@@ -59,8 +59,8 @@
   {
    "fonte": "biglietterie",
    "url": "https://dice.fm/browse/milano-5d68e89f7f285e094f60b00e/music/gig",
-   "eventi": 22,
-   "link": 22
+   "eventi": 23,
+   "link": 23
   },
   {
    "fonte": "biglietterie",
@@ -460,7 +460,7 @@
   "ticketone": [
    {
     "richieste": 203,
-    "eventi": 3360,
+    "eventi": 3361,
     "giorniPieni": 0
    }
   ]
