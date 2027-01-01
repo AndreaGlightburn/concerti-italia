@@ -1,19 +1,19 @@
 {
- "aggiornato": "2026-12-31T19:51:22.836Z",
+ "aggiornato": "2027-01-01T06:55:20.311Z",
  "fonti": [
   {
    "id": "tm",
    "nome": "Ticketmaster",
    "ok": true,
-   "eventi": 502,
-   "secondi": 8
+   "eventi": 501,
+   "secondi": 6
   },
   {
    "id": "to",
    "nome": "TicketOne",
    "ok": true,
-   "eventi": 3361,
-   "secondi": 118
+   "eventi": 3346,
+   "secondi": 105
   },
   {
    "id": "vt",
@@ -27,14 +27,14 @@
    "nome": "Altre biglietterie (DICE, Ticketsms, Mailticket, Do It Yourself)",
    "ok": true,
    "eventi": 80,
-   "secondi": 74
+   "secondi": 69
   },
   {
    "id": "web",
    "nome": "Siti di locali, palazzetti e festival",
    "ok": true,
-   "eventi": 92,
-   "secondi": 150
+   "eventi": 94,
+   "secondi": 144
   },
   {
    "id": "bit",
@@ -44,11 +44,11 @@
    "eventi": 0
   }
  ],
- "eventi": 2943,
- "confrontabili": 795,
+ "eventi": 2931,
+ "confrontabili": 793,
  "nuoviPreferiti": 0,
  "avvisiInviati": 0,
- "durataSecondi": 468,
+ "durataSecondi": 425,
  "pagine": [
   {
    "fonte": "vivaticket",
@@ -59,15 +59,15 @@
   {
    "fonte": "biglietterie",
    "url": "https://dice.fm/browse/milano-5d68e89f7f285e094f60b00e/music/gig",
-   "eventi": 23,
-   "link": 23
+   "eventi": 24,
+   "link": 24
   },
   {
    "fonte": "biglietterie",
    "url": "https://www.mailticket.it/",
-   "eventi": 54,
-   "link": 54,
-   "riserva": 54
+   "eventi": 53,
+   "link": 53,
+   "riserva": 53
   },
   {
    "fonte": "biglietterie",
@@ -132,7 +132,7 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 707708,
+    "byte": 707719,
     "linkInterni": 98,
     "esempi": [
      "/eventi/",
@@ -201,7 +201,7 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 455745,
+    "byte": 455742,
     "linkInterni": 109,
     "esempi": [
      "/feed/",
@@ -344,9 +344,9 @@
    "fonte": "siti",
    "url": "https://www.teatrolafenice.it/event-category/concerti-2026-27/",
    "regione": "Veneto",
-   "eventi": 23,
-   "link": 23,
-   "riserva": 23
+   "eventi": 25,
+   "link": 25,
+   "riserva": 25
   },
   {
    "fonte": "siti",
@@ -356,7 +356,7 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 237910,
+    "byte": 237908,
     "linkInterni": 58,
     "esempi": [
      "/wp-json/oembed/1.0/embed",
@@ -459,8 +459,8 @@
  "diagnostica": {
   "ticketone": [
    {
-    "richieste": 203,
-    "eventi": 3361,
+    "richieste": 199,
+    "eventi": 3346,
     "giorniPieni": 0
    }
   ]
