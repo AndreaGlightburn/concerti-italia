@@ -1,5 +1,5 @@
 {
- "aggiornato": "2027-01-02T06:16:11.439Z",
+ "aggiornato": "2027-01-02T13:52:26.967Z",
  "fonti": [
   {
    "id": "tm",
@@ -13,7 +13,7 @@
    "nome": "TicketOne",
    "ok": true,
    "eventi": 3339,
-   "secondi": 129
+   "secondi": 95
   },
   {
    "id": "vt",
@@ -27,14 +27,14 @@
    "nome": "Altre biglietterie (DICE, Ticketsms, Mailticket, Do It Yourself)",
    "ok": true,
    "eventi": 79,
-   "secondi": 76
+   "secondi": 69
   },
   {
    "id": "web",
    "nome": "Siti di locali, palazzetti e festival",
    "ok": true,
    "eventi": 93,
-   "secondi": 151
+   "secondi": 149
   },
   {
    "id": "bit",
@@ -48,7 +48,7 @@
  "confrontabili": 792,
  "nuoviPreferiti": 0,
  "avvisiInviati": 0,
- "durataSecondi": 485,
+ "durataSecondi": 421,
  "pagine": [
   {
    "fonte": "vivaticket",
@@ -76,7 +76,7 @@
    "link": 0,
    "nota": "nessun evento né link a eventi trovati",
    "diag": {
-    "byte": 150516,
+    "byte": 150727,
     "linkInterni": 44,
     "esempi": [
      "/favicon.ico",
@@ -400,7 +400,7 @@
    "link": 5,
    "nota": "pagine evento senza dati strutturati",
    "diag": {
-    "byte": 88888,
+    "byte": 88896,
     "linkInterni": 54,
     "esempi": [
      "/it/festival/musica",
@@ -434,7 +434,7 @@
     "vivaticket": [],
     "primoEvento": {
      "url": "https://www.operaestate.it/it/festival/bmotion/danza",
-     "byte": 94831,
+     "byte": 94839,
      "ldJson": 3,
      "microdata": false,
      "og": [],
